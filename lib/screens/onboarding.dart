@@ -19,7 +19,7 @@ class WelcomeScreen extends ConsumerWidget {
       key: const Key('welcome'),
       body: Column(children: [
         SizedBox(
-          height: h * 0.5,
+          height: h * 0.44,
           width: double.infinity,
           child: Stack(fit: StackFit.expand, children: [
             Image.asset('assets/images/welcome-hero.jpg', fit: BoxFit.cover),

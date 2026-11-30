@@ -201,7 +201,7 @@ void showReportSheet(BuildContext context, WidgetRef ref, Post post) {
     shape: const RoundedRectangleBorder(borderRadius: BorderRadius.vertical(top: Radius.circular(24))),
     builder: (c) => StatefulBuilder(
       builder: (c, set) => SafeArea(
-        child: Padding(
+        child: SingleChildScrollView(
           key: const Key('report-sheet'),
           padding: const EdgeInsets.fromLTRB(20, 12, 20, 16),
           child: Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.start, children: [
