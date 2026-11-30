@@ -89,11 +89,14 @@ class AppChip extends StatelessWidget {
           height: 34,
           padding: const EdgeInsets.symmetric(horizontal: 14),
           decoration: BoxDecoration(color: selected ? C.accentFill : C.accentTint, borderRadius: BorderRadius.circular(999)),
-          alignment: Alignment.center,
-          child: Row(mainAxisSize: MainAxisSize.min, children: [
-            if (icon != null) ...[Icon(icon, size: 15, color: selected ? Colors.white : C.accentFill), const SizedBox(width: 5)],
-            Text(label, style: T.label.copyWith(fontSize: 14, color: selected ? Colors.white : C.accentFill)),
-          ]),
+          // widthFactor 1: hug the label (an aligned Container would stretch to the Wrap's full width).
+          child: Center(
+            widthFactor: 1,
+            child: Row(mainAxisSize: MainAxisSize.min, children: [
+              if (icon != null) ...[Icon(icon, size: 15, color: selected ? Colors.white : C.accentFill), const SizedBox(width: 5)],
+              Text(label, style: T.label.copyWith(fontSize: 14, color: selected ? Colors.white : C.accentFill)),
+            ]),
+          ),
         ),
       );
 }

@@ -56,6 +56,8 @@ void main() {
     await tap(t, 'verify');
     expect(find.byKey(const Key('profile-setup')), findsOneWidget);
     await tap(t, 'interest-Debate');
+    // Chips hug their label instead of stretching across the Wrap.
+    expect(t.getSize(find.byKey(const Key('interest-Debate'))).width, lessThan(150));
     await tap(t, 'finish');
     expect(find.byKey(const Key('poll')), findsOneWidget);
   });
