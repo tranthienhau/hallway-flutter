@@ -1,6 +1,6 @@
 name: capture
 
-# Dispatched from the pod by make-poc-pod. Captures real Android screenshots + a demo GIF on a
+# Dispatched from the pod by make-poc-pod (Hallway POC). Captures real Android screenshots + a demo GIF on a
 # KVM emulator and uploads them as the "capture" artifact. Never commits to the repo.
 # The emulator steps live in .github/scripts/capture-emulator.sh (copied from the skill's
 # templates/): android-emulator-runner runs each `script:` line in its own shell.
