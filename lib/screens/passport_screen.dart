@@ -3,6 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:qr_flutter/qr_flutter.dart';
 
 import '../data/mock.dart';
+import '../l10n/strings.dart';
 import '../state/providers.dart';
 import '../theme/tokens.dart';
 import '../ui/widgets.dart';
@@ -22,7 +23,14 @@ class PassportScreen extends ConsumerWidget {
           ]),
         );
     return ListView(key: const Key('passport-list'), padding: const EdgeInsets.only(bottom: 24), children: [
-      TabHeader(s.t('passport')),
+      TabHeader(
+        s.t('passport'),
+        trailing: TextButton(
+          key: const Key('lang-toggle'),
+          onPressed: () => ref.read(langProvider.notifier).set(s.ar ? Lang.en : Lang.ar),
+          child: Text(s.ar ? 'EN' : 'عربي', style: T.label.copyWith(color: C.accentFill, fontSize: 16, fontFamily: s.ar ? 'Barlow Condensed' : 'IBM Plex Sans Arabic')),
+        ),
+      ),
       Padding(
         padding: const EdgeInsets.symmetric(horizontal: 20),
         child: Container(
