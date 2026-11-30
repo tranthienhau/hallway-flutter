@@ -1,0 +1,453 @@
+{
+  "title": "Hallway",
+  "slug": "hallway",
+  "domain": "social",
+  "style": "bright",
+  "allow3D": false,
+  "language": "Bilingual English + Arabic. English screens are left-to-right; the Arabic variant mirrors to a full right-to-left layout.",
+  "features": [
+    "Sign up with a university email and a short profile (name, major, year, interests)",
+    "Pulse: a live campus feed with posts, polls and a 'Same' button (one tap to say 'me too')",
+    "Moments: photos and short clips taken with the in-app camera only, shared by everyone at the same hangout or event",
+    "Hangouts: small plans any student can create and join (place, time, spots left)",
+    "Clubs and circles with group chat",
+    "Events with QR tickets and check in",
+    "A map of places and plans, never people",
+    "Passport: a profile with a personal QR code, people met and stamps",
+    "Notifications, report and block",
+    "Arabic and English with full right-to-left layout"
+  ],
+  "bannedTerms": [
+    "live location",
+    "track friends",
+    "nearby people",
+    "dating",
+    "subscription",
+    "premium",
+    "crypto",
+    "ads"
+  ],
+  "screenCount": 18,
+  "sharedComponents": {
+    "bottomTabBar": {
+      "tabs": [
+        "Pulse",
+        "Plans",
+        "Map",
+        "Clubs",
+        "Passport"
+      ],
+      "labelsAr": [
+        "النبض",
+        "الخطط",
+        "الخريطة",
+        "الأندية",
+        "الجواز"
+      ],
+      "icons": [
+        "activity",
+        "calendar",
+        "map",
+        "users",
+        "id-card"
+      ],
+      "note": "Flat white bar, 1px top border, no gradient. Active tab: icon + label in accentFill with a small accentTint pill behind the icon; inactive: text.secondary. In the Arabic screen the order is mirrored (Pulse is the RIGHTMOST tab)."
+    },
+    "statusBar": "Header row on tab screens: screen title in display style on the left (right in Arabic), on the right a bell icon button with a pink support dot and a round 36px real-photo avatar.",
+    "controls": "Primary button: pill, 52px tall, accentFill with white label (pressed accentPressed, disabled 40% opacity). Secondary button: pill, white with 1.5px borderStrong border, ink label. Text input: 12px radius, 52px, white, borderStrong border, focus = 2px accentFill ring, error = danger border + 13px helper. Card: white, 20px radius, soft shadow. Chip: pill, 32px, accentTint fill with accentFill text, 13px. 'Same' button: pill, 36px, outline accentFill with a small two-overlapping-circles icon and count, pressed state = accentFill fill + white label."
+  },
+  "screens": [
+    {
+      "name": "welcome",
+      "purpose": "First launch: what the app is and pick a language",
+      "content": "Full-bleed real photo hero of four university students laughing together on campus steps at golden hour (top 55%); app name 'Hallway' in Oswald display; headline 'See what is happening on campus right now'; subline 'Meet people in real life, not just online.'; language segmented control 'English | العربية' with English selected; primary button 'Get started'; text button 'I already have an account'",
+      "group": "onboarding",
+      "nav": "none",
+      "states": [
+        "default"
+      ]
+    },
+    {
+      "name": "signup",
+      "purpose": "Sign up with a university email",
+      "content": "Back arrow; title 'Join your campus'; subtitle 'Only students with a university email can join.'; input 'University email' filled 'noor.haddad@coastline.edu' with success check and helper 'Coastline University, verified domain'; 6-box verification code row showing '4 8 2 1 _ _' with caption 'Code sent, expires in 04:52'; primary 'Verify and continue'; footnote 'By continuing you accept the Community Guidelines' (14px)",
+      "group": "onboarding",
+      "nav": "none",
+      "states": [
+        "default"
+      ]
+    },
+    {
+      "name": "profile-setup",
+      "purpose": "Create a short profile",
+      "content": "Progress '2 of 2'; title 'Your profile'; round 96px real-photo avatar of Noor Haddad (young woman, hijab, warm smile) with small camera edit badge; inputs 'Name: Noor Haddad', 'Major: Computer Science', year chips 'Year 1' 'Year 2' 'Year 3' (selected) 'Year 4'; 'Interests' chip cloud: Coffee (selected), Football, Design (selected), Debate, Hiking, Gaming (selected), Photography, Volunteering; primary 'Finish'",
+      "group": "onboarding",
+      "nav": "none",
+      "states": [
+        "default"
+      ]
+    },
+    {
+      "name": "pulse",
+      "purpose": "Live campus feed with posts, polls and the Same button",
+      "content": "Header 'Pulse' with live dot chip 'Live, 1,284 on campus'; FOCAL gradient poll card 'Which library floor is the quietest right now?' with 3 options and bars (Floor 3, 46%; Floor 1, 31%; Basement, 23%) and caption '312 votes, 18 min left'; post card by Omar Saleh (real photo avatar, 'Engineering, 12 min'): 'Free coffee at the Student Center until 2 pm, bring your own cup' with a real photo of coffee cups on a counter, 'Same 84' button and comment count 12; post by Lina Farouk ('Design, 25 min'): 'Anyone else stuck on the 4 pm shuttle?' with 'Same 41'; floating round accentFill compose button with plus icon",
+      "group": "core",
+      "nav": "Pulse",
+      "states": [
+        "default"
+      ]
+    },
+    {
+      "name": "pulse-arabic",
+      "purpose": "The same live feed in Arabic, full right-to-left layout",
+      "content": "Same layout as Pulse mirrored right-to-left, all copy in Arabic using IBM Plex Sans Arabic: header 'النبض' right-aligned, live chip 'مباشر، ١٬٢٨٤ في الحرم'; FOCAL gradient poll card 'أي طابق في المكتبة الأهدأ الآن؟' with options 'الطابق ٣' 46%, 'الطابق ١' 31%, 'الطابق السفلي' 23%; post by عمر صالح 'قهوة مجانية في مركز الطلاب حتى الساعة ٢' with button 'مثلي ٨٤'; post by لينا فاروق 'هل علق أحد في حافلة الساعة ٤؟' with 'مثلي ٤١'; compose button on the LEFT",
+      "group": "core",
+      "nav": "Pulse",
+      "states": [
+        "default"
+      ]
+    },
+    {
+      "name": "plans",
+      "purpose": "Browse hangouts and events, join one",
+      "content": "Header 'Plans'; segmented control 'Hangouts | Events' (Hangouts selected); filter chips 'Today' (selected), 'This week', 'Study', 'Sports', 'Food'; FOCAL featured hangout card with real photo of students playing padel at night 'Padel doubles, need 2 more', 'Sports Hall court 2, Today 8:00 pm', 3 stacked avatars + '2 spots left', pill 'Join'; list rows: 'Karak and study session' (Library cafe, 5:30 pm, 4 of 6), 'Sunset walk on the waterfront path' (6:15 pm, 7 going), 'Board games night' (Student Center room 104, 9 pm, 3 spots); round compose button 'New plan'",
+      "group": "core",
+      "nav": "Plans",
+      "states": [
+        "default",
+        "empty"
+      ]
+    },
+    {
+      "name": "plans-empty",
+      "purpose": "Plans list when nothing is planned today",
+      "content": "Header 'Plans', segmented 'Hangouts | Events', chips; real photo of an empty campus bench under a palm tree in soft morning light; title 'No plans yet today'; body 'Start one, small plans fill up fast.'; primary 'Create a hangout'",
+      "group": "core",
+      "nav": "Plans",
+      "states": [
+        "empty"
+      ]
+    },
+    {
+      "name": "hangout-detail",
+      "purpose": "See a hangout, join it and its shared moments",
+      "content": "Back arrow; real photo cover of padel court at night; title 'Padel doubles, need 2 more'; info rows: clock 'Today, 8:00 pm to 9:30 pm', map-pin 'Sports Hall, court 2', users '4 of 6 going'; host row 'Hosted by Yusuf Rahman' with real photo avatar; 'Going' avatars row (Yusuf, Omar, Maya, Khalid); section 'Moments' with 3 square real photos from the court and a camera tile 'Add a moment' (caption 'Camera only, visible to people at this plan'); FOCAL bottom bar primary 'Join plan'; small text button 'Report'",
+      "group": "detail",
+      "nav": "none",
+      "states": [
+        "default"
+      ]
+    },
+    {
+      "name": "create-hangout",
+      "purpose": "Create a small plan anyone can join",
+      "content": "Close X; title 'New hangout'; input 'What is the plan?' filled 'Karak and study session'; category chips Study (selected), Food, Sports, Games, Walk; row 'Where' with 'Library cafe' and a small flat map thumbnail; row 'When' 'Today, 5:30 pm'; stepper 'Spots' showing 6 (minus/plus); toggle 'Only my clubs can see this' off; caption 'Plans show places, never where people are.'; primary 'Post plan'",
+      "group": "detail",
+      "nav": "none",
+      "states": [
+        "default"
+      ]
+    },
+    {
+      "name": "moment-camera",
+      "purpose": "Take a photo or short clip with the in-app camera only",
+      "content": "Full-screen real photo viewfinder of friends laughing around a cafe table with karak tea; top chip 'Sharing to: Karak and study session'; mode switch 'Photo | Clip' with Clip showing '0:08 / 0:15'; FOCAL large round white shutter ring with accent inner circle; flip-camera icon; small caption 'No gallery uploads, moments are live only'. No tab bar",
+      "group": "detail",
+      "nav": "none",
+      "states": [
+        "default"
+      ]
+    },
+    {
+      "name": "moments-album",
+      "purpose": "Shared moments from everyone at one event",
+      "content": "Back arrow; title 'Moments'; subtitle 'Spring Food Fair, 46 moments from 19 people'; FOCAL masonry grid of real photos (food stalls, students holding dessert cups, string lights, a group selfie), two tiles with a small play badge '0:12'; each tile has tiny avatar of who took it; bottom primary 'Add a moment'",
+      "group": "detail",
+      "nav": "none",
+      "states": [
+        "default"
+      ]
+    },
+    {
+      "name": "event-ticket",
+      "purpose": "Event QR ticket and check in",
+      "content": "Close X; real photo banner of a lit outdoor food fair at dusk; title 'Spring Food Fair'; 'Thu 14 May, 6:00 pm, Main Quad'; FOCAL white ticket card with a large QR code, ticket id 'HW-2026-04817', name 'Noor Haddad', status chip 'Ready to check in'; dashed tear line; caption 'Show this at the gate. Brightness goes up automatically.'; secondary 'Add to calendar'",
+      "group": "detail",
+      "nav": "none",
+      "states": [
+        "default"
+      ]
+    },
+    {
+      "name": "clubs",
+      "purpose": "Clubs and circles",
+      "content": "Header 'Clubs'; search input 'Search clubs and circles'; section 'My circles' horizontal cards: 'CS Year 3' (24 members, 3 new), 'Morning runners' (11 members); FOCAL featured club card real photo of a debate team on stage 'Debate Society' 186 members, chip 'Event Thursday', pill 'Open chat'; list rows with real photo club logos: 'Photography Club' 142 members, 'Robotics Lab' 98 members, 'Volunteer Network' 230 members, each with 'Join' secondary pill",
+      "group": "core",
+      "nav": "Clubs",
+      "states": [
+        "default"
+      ]
+    },
+    {
+      "name": "group-chat",
+      "purpose": "Group chat for a club or circle",
+      "content": "Header with back arrow, round club photo, 'Debate Society', '186 members, 12 online'; pinned announcement card 'Practice moved to Room 210 on Thursday'; messages: Khalid Mansour 'Who has the motion for Thursday?', Sara Idris 'This house would ban homework, I will send the brief', own bubble in accentFill 'I can be first speaker', poll bubble 'Pizza after practice? Yes 14 / No 2'; input bar 'Message' with camera and send buttons. No tab bar",
+      "group": "detail",
+      "nav": "none",
+      "states": [
+        "default"
+      ]
+    },
+    {
+      "name": "map",
+      "purpose": "A map of places and plans, never people",
+      "content": "Full-height flat light campus map (buildings in surfaceAlt, paths in white, a green lawn); pins only for places and plans: 'Library cafe' (plan pin with '4'), 'Sports Hall' (plan pin '2'), 'Main Quad' (event pin, support pink), 'Student Center'; top privacy chip with shield icon 'Places and plans only, never people'; filter chips 'All' (selected), 'Plans', 'Events', 'Food', 'Study'; FOCAL bottom sheet card for selected pin 'Sports Hall, Padel doubles, 8:00 pm, 2 spots' with 'View plan' button",
+      "group": "core",
+      "nav": "Map",
+      "states": [
+        "default"
+      ]
+    },
+    {
+      "name": "passport",
+      "purpose": "Profile with QR code, people met and stamps",
+      "content": "Header 'Passport' with settings gear; FOCAL gradient passport card: real photo avatar Noor Haddad, 'Computer Science, Year 3', a white QR code tile 'Scan to connect', stats '38 people met', '14 stamps', '9 plans'; section 'Stamps' grid of 6 round flat 2D badge stamps with labels: 'First hangout', 'Food Fair 2026', 'Early bird', 'Club founder', 'Debate night', 'Explorer' (last two greyed, locked); section 'People met' row of 6 real photo avatars with names and '+32'",
+      "group": "core",
+      "nav": "Passport",
+      "states": [
+        "default"
+      ]
+    },
+    {
+      "name": "notifications",
+      "purpose": "Notifications about plans, clubs and events",
+      "content": "Back arrow, title 'Notifications', text button 'Mark all read'; section 'Today': 'Yusuf accepted you into Padel doubles' 2 min, 'Spring Food Fair starts in 1 hour, your ticket is ready' 48 min, '84 people said Same to your post' 1 h; section 'Earlier': 'Debate Society: practice moved to Room 210' yesterday, 'You earned the Early bird stamp' yesterday; unread rows have accentTint background and a small accent dot",
+      "group": "settings",
+      "nav": "none",
+      "states": [
+        "default"
+      ]
+    },
+    {
+      "name": "report-block",
+      "purpose": "Report a post or block a user",
+      "content": "Dimmed Pulse feed behind a bottom sheet; sheet title 'Report post'; subtitle 'Your report is anonymous. Our team reviews it within 24 hours.'; radio options 'Harassment or bullying', 'Spam', 'Hate speech', 'Personal information shared', 'Something else' (Spam selected); toggle 'Also block Omar S.' on with caption 'They will not see your posts or plans'; primary 'Send report'; text button 'Cancel'",
+      "group": "settings",
+      "nav": "none",
+      "states": [
+        "default"
+      ]
+    }
+  ],
+  "designSystem": {
+    "variant": "P29",
+    "theme": "light",
+    "frame": "393x852 mobile, top inset 59px, bottom inset 34px",
+    "color": {
+      "background": "#F4FBFC",
+      "surface": "#FFFFFF",
+      "surfaceAlt": "#E6F4F7",
+      "accent": "#00C2E8",
+      "accentFill": "#00788F",
+      "accentTint": "#DBF6FC",
+      "accentPressed": "#007087",
+      "support": "#FF7AB6",
+      "text": {
+        "primary": "#0C1C1F",
+        "secondary": "#3E5358",
+        "tertiary": "#5A6F74"
+      },
+      "border": "#D2E4E8",
+      "success": "#16A34A",
+      "warning": "#D97706",
+      "danger": "#DC2626",
+      "gradient": [
+        "#00788F",
+        "#007087"
+      ],
+      "statusOn": {
+        "warning": {
+          "fg": "#A75906",
+          "tint": "#FAEFE1"
+        },
+        "success": {
+          "fg": "#0E7C3A",
+          "tint": "#E3F4E9"
+        },
+        "danger": {
+          "fg": "#CE2020",
+          "tint": "#FBE5E5"
+        },
+        "info": {
+          "fg": "#00748A",
+          "tint": "#E0EFF2"
+        }
+      },
+      "supportStrong": "#FF529E",
+      "borderStrong": "#669CA0"
+    },
+    "type": {
+      "fontFamily": "Barlow Condensed",
+      "displayFamily": "Oswald",
+      "numeralFamily": "Oswald",
+      "arabicFamily": "IBM Plex Sans Arabic",
+      "fontNote": "Picked row font Barlow Condensed / Oswald has no Arabic glyphs; IBM Plex Sans Arabic (Google Font, OFL) is used for all Arabic text.",
+      "display": "32 / 600 / -0.01em",
+      "title": "20 / 600",
+      "body": "16 / 400",
+      "label": "14 / 600",
+      "caption": "13 / 500",
+      "minSize": "12px (13px chips and tags, 14px safety or legal text)",
+      "scaleRule": "Use only the 5 declared sizes (display, title, body, label, caption)."
+    },
+    "radius": {
+      "card": 20,
+      "control": 14,
+      "input": 12,
+      "pill": 999
+    },
+    "spacing": "8pt scale (4, 8, 12, 16, 24, 32); screen edge padding 20px",
+    "elevation": "card = 0 1px 2px rgba(12,28,31,.04) + 0 8px 24px rgba(12,28,31,.06)",
+    "icons": "Lucide rounded outline, 24px, 1.75 stroke",
+    "a11y": "white labels only on accentFill; text on gradients >= 4.5:1; tap targets >= 44pt"
+  },
+  "tokenCheck": {
+    "results": [
+      {
+        "pair": "text.primary on background",
+        "ratio": 16.69,
+        "target": 4.5,
+        "pass": true,
+        "fixedTo": null,
+        "after": null
+      },
+      {
+        "pair": "text.primary on surface",
+        "ratio": 17.48,
+        "target": 4.5,
+        "pass": true,
+        "fixedTo": null,
+        "after": null
+      },
+      {
+        "pair": "text.secondary on background",
+        "ratio": 7.76,
+        "target": 4.5,
+        "pass": true,
+        "fixedTo": null,
+        "after": null
+      },
+      {
+        "pair": "text.secondary on surface",
+        "ratio": 8.13,
+        "target": 4.5,
+        "pass": true,
+        "fixedTo": null,
+        "after": null
+      },
+      {
+        "pair": "text.tertiary on background",
+        "ratio": 5.06,
+        "target": 4.5,
+        "pass": true,
+        "fixedTo": null,
+        "after": null
+      },
+      {
+        "pair": "text.tertiary on surface",
+        "ratio": 5.3,
+        "target": 4.5,
+        "pass": true,
+        "fixedTo": null,
+        "after": null
+      },
+      {
+        "pair": "white label on accentFill (buttons)",
+        "ratio": 4.62,
+        "target": 4.5,
+        "pass": true,
+        "fixedTo": null,
+        "after": null
+      },
+      {
+        "pair": "accentFill text on accentTint (chips, selected)",
+        "ratio": 4.09,
+        "target": 4.5,
+        "pass": false,
+        "fixedTo": "#00788F",
+        "after": 4.56
+      },
+      {
+        "pair": "accentFill as link text on background",
+        "ratio": 4.91,
+        "target": 4.5,
+        "pass": true,
+        "fixedTo": null,
+        "after": null
+      },
+      {
+        "pair": "white on hero gradient (both stops)",
+        "ratio": 5.14,
+        "target": 4.5,
+        "pass": true,
+        "fixedTo": null,
+        "after": null
+      },
+      {
+        "pair": "warning text on its tint and on surface",
+        "ratio": 2.81,
+        "target": 4.5,
+        "pass": false,
+        "fixedTo": "#A75906",
+        "after": 4.54
+      },
+      {
+        "pair": "success text on its tint and on surface",
+        "ratio": 2.89,
+        "target": 4.5,
+        "pass": false,
+        "fixedTo": "#0E7C3A",
+        "after": 4.64
+      },
+      {
+        "pair": "danger text on its tint and on surface",
+        "ratio": 4.01,
+        "target": 4.5,
+        "pass": false,
+        "fixedTo": "#CE2020",
+        "after": 4.53
+      },
+      {
+        "pair": "info text on its tint and on surface",
+        "ratio": 4.36,
+        "target": 4.5,
+        "pass": false,
+        "fixedTo": "#00748A",
+        "after": 4.6
+      },
+      {
+        "pair": "support as chart line / icon on surface (non-text 3:1)",
+        "ratio": 2.41,
+        "target": 3.0,
+        "pass": false,
+        "fixedTo": "#FF529E",
+        "after": 3.02
+      },
+      {
+        "pair": "input / control border on surface (non-text 3:1)",
+        "ratio": 1.31,
+        "target": 3.0,
+        "pass": false,
+        "fixedTo": "#669CA0",
+        "after": 3.08
+      }
+    ],
+    "changed": {
+      "accentFill": {
+        "from": "#008099",
+        "to": "#00788F"
+      }
+    },
+    "passed": true
+  }
+}

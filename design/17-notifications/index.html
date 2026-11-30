@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700&amp;family=Oswald:wght@500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "divider": "#D2E4E8", "on-secondary-fixed": "#001f27", "text-primary": "#0C1C1F", "accent": "#00C2E8", "warning-bg": "#FAEFE1", "surface-container-low": "#eef5f6", "tertiary-fixed-dim": "#ffb0ce", "tertiary-fixed": "#ffd9e5", "inverse-on-surface": "#ebf2f3", "text-secondary": "#3E5358", "on-secondary": "#ffffff", "secondary-fixed": "#b2ebff", "on-tertiary": "#ffffff", "surface-container-high": "#e2e9ea", "on-primary-fixed": "#001f27", "info-text": "#00748A", "surface-alt": "#E6F4F7", "error-container": "#ffdad6", "on-tertiary-fixed-variant": "#861653", "surface-dim": "#d4dbdc", "on-secondary-fixed-variant": "#004e5e", "on-tertiary-fixed": "#3e0022", "inverse-primary": "#7cd3ec", "accent-tint": "#DBF6FC", "secondary": "#00677d", "secondary-container": "#3bd7fe", "inverse-surface": "#2b3233", "danger-text": "#CE2020", "accent-fill": "#00788F", "outline-variant": "#bec8cc", "surface-variant": "#dde4e5", "on-background": "#161d1e", "error": "#ba1a1a", "secondary-fixed-dim": "#3bd7fe", "on-primary-container": "#dbf5ff", "primary-container": "#00788f", "on-primary": "#ffffff", "on-secondary-container": "#005a6d", "tertiary": "#992762", "surface-container": "#e8eff0", "on-error-container": "#93000a", "primary-fixed": "#b0ecff", "surface-bright": "#f4fbfc", "primary": "#005e70", "danger-bg": "#FBE5E5", "on-tertiary-container": "#ffecf1", "text-tertiary": "#5A6F74", "background": "#F4FBFC", "on-surface-variant": "#3e484c", "primary-fixed-dim": "#7cd3ec", "surface-container-highest": "#dde4e5", "tertiary-container": "#b8417b", "support-strong": "#FF529E", "on-surface": "#161d1e", "on-error": "#ffffff", "surface-container-lowest": "#ffffff", "surface": "#FFFFFF", "on-primary-fixed-variant": "#004e5e", "outline": "#6e797c", "success-bg": "#E3F4E9", "info-bg": "#E0EFF2", "success-text": "#0E7C3A", "warning-text": "#A75906", "surface-tint": "#00687c", "accent-pressed": "#007087", "control-border": "#669CA0", "support": "#FF7AB6" }, borderRadius: { "DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px" }, spacing: { "space-lg": "1rem", "space-xs": "0.25rem", "gutter": "1rem", "space-2xl": "2rem", "margin": "1.25rem", "space-md": "0.75rem", "space-xl": "1.5rem", "space-sm": "0.5rem" }, fontFamily: { "title": ["Barlow Condensed"], "label": ["Barlow Condensed"], "body": ["Barlow Condensed"], "display": ["Oswald"], "caption": ["Barlow Condensed"] }, fontSize: { "title": ["20px", { "lineHeight": "26px", "fontWeight": "600" }], "label": ["14px", { "lineHeight": "18px", "fontWeight": "600" }], "body": ["16px", { "lineHeight": "22px", "fontWeight": "400" }], "display": ["32px", { "lineHeight": "40px", "fontWeight": "600" }], "caption": ["13px", { "lineHeight": "16px", "fontWeight": "500" }] } } } }</script><style>@layer base { html, body { width: 100%; margin: 0; padding: 0; background-color: #F4FBFC; } body { overscroll-behavior: none; } .pb-safe { padding-bottom: env(safe-area-inset-bottom, 0px); } .pt-safe { padding-top: env(safe-area-inset-top, 0px); } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style></head><body class="bg-background font-body text-body text-text-primary min-h-screen flex flex-col antialiased selection:bg-accent-tint selection:text-primary"><header class="fixed top-0 w-full z-50 pt-safe bg-background/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(12,28,31,0.04)]"><div class="h-16 px-margin flex items-center justify-between"><div class="flex items-center gap-space-sm"><button aria-label="Go back" class="w-11 h-11 -ml-space-xs rounded-full flex items-center justify-center text-text-primary hover:bg-surface-alt active:scale-95 transition-all" onclick="history.back()" type="button"><span class="material-symbols-outlined text-[24px]">arrow_back</span></button><h1 class="font-display text-title tracking-wide text-text-primary leading-none select-none">Notifications</h1></div><div class="flex items-center gap-space-sm"><button class="h-11 px-space-md rounded-full flex items-center justify-center text-primary-container font-label text-label hover:bg-accent-tint active:scale-95 transition-all" type="button">Mark all read</button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shadow-sm"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex-1 flex flex-col relative w-full pt-16 bg-background pb-safe"><div class="flex flex-col w-full px-margin pb-10">
+<div class="flex items-center justify-between pt-2 pb-3">
+<span class="font-label text-caption uppercase tracking-wider text-text-tertiary">Today</span>
+<span class="font-label text-caption text-info-text bg-accent-tint px-2.5 py-0.5 rounded-full">3 new</span>
+</div>
+<div class="flex flex-col gap-space-sm">
+<!-- Focal Unread Row -->
+<div class="relative bg-accent-tint rounded-[20px] p-4 shadow-[0_4px_20px_rgba(0,120,143,0.08)] transition-all active:scale-[0.99] flex flex-col gap-3" id="notif-1">
+<div class="flex items-start gap-3.5">
+<div class="relative shrink-0">
+<img alt="Yusuf Rahman" class="w-12 h-12 rounded-full object-cover shadow-sm" src="https://lh3.googleusercontent.com/aida/ALJJyrCOyfZS2npTleI4FqDeM9XNWP-J2CoU9X5m9eiToCKnz60ktYQocy_czKs9CAHkcDKjnZAx1242SIa1DRk7sZB275lXS3CYl4CEz8lt76aTmgryols8fkc55kDMvT35Z3w-tJ6kV6fjQ9IapAGdGnQPP1o-GqKCr4jQpmCJz-Od-8M4LfOQ-uibXDuM00cGsmBaiyBz7sKZTFyi9te_qLPCETQRiCwVwWiIHiC0J9rCoLo"/>
+<div class="absolute -bottom-1 -right-1 w-5 h-5 rounded-full bg-accent-fill text-on-primary flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-[12px] leading-none">sports_tennis</span>
+</div>
+</div>
+<div class="flex-1 min-w-0 pr-2">
+<div class="flex items-baseline justify-between gap-2">
+<h2 class="font-title text-title text-text-primary leading-tight truncate">
+              Yusuf accepted you into Padel doubles
+            </h2>
+<div class="w-2 h-2 rounded-full bg-accent shrink-0 mt-1 shadow-[0_0_8px_#00C2E8]"></div>
+</div>
+<p class="font-body text-body text-text-secondary mt-0.5">
+            Sports Hall, Court 2 • Today 8:00 pm
+          </p>
+<span class="font-caption text-caption text-text-tertiary block mt-1">2 min ago</span>
+</div>
+</div>
+<div class="flex items-center justify-between pt-1">
+<div class="flex items-center gap-1.5 text-text-secondary">
+<span class="material-symbols-outlined text-[16px] text-accent-fill">group</span>
+<span class="font-caption text-caption">4/4 players confirmed</span>
+</div>
+<button class="h-8 px-4 rounded-full bg-surface text-accent-fill font-label text-caption shadow-sm hover:bg-surface-alt active:scale-95 transition-all flex items-center gap-1" type="button">
+<span>View plan</span>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+</button>
+</div>
+</div>
+<!-- Second Unread Row (Ticket) -->
+<div class="relative bg-accent-tint rounded-[18px] p-3.5 shadow-[0_2px_12px_rgba(0,120,143,0.06)] transition-all active:scale-[0.99] flex items-center gap-3.5" id="notif-2">
+<div class="w-10 h-10 rounded-full bg-surface text-accent-fill flex items-center justify-center shrink-0 shadow-sm">
+<span class="material-symbols-outlined text-[20px]">confirmation_number</span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-start justify-between gap-2">
+<h2 class="font-title text-title text-text-primary text-[17px] leading-snug line-clamp-1">
+            Spring Food Fair starts in 1 hour, your ticket is ready
+          </h2>
+<div class="w-2 h-2 rounded-full bg-accent shrink-0 mt-1.5 shadow-[0_0_8px_#00C2E8]"></div>
+</div>
+<p class="font-body text-body text-text-secondary text-[15px] truncate mt-0.5">
+          Main Quad • Ticket HW-2026-04817
+        </p>
+<span class="font-caption text-caption text-text-tertiary block mt-0.5">48 min ago</span>
+</div>
+</div>
+<!-- Third Unread Row (Pulse / Same) -->
+<div class="relative bg-accent-tint rounded-[18px] p-3.5 shadow-[0_2px_12px_rgba(0,120,143,0.06)] transition-all active:scale-[0.99] flex items-center gap-3.5" id="notif-3">
+<div class="w-10 h-10 rounded-full bg-surface text-accent-fill flex items-center justify-center shrink-0 shadow-sm">
+<svg class="w-5 h-5 text-accent-fill" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+<circle cx="9" cy="12" r="5"></circle>
+<circle cx="15" cy="12" r="5"></circle>
+</svg>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-start justify-between gap-2">
+<h2 class="font-title text-title text-text-primary text-[17px] leading-snug truncate">
+            84 people said Same to your post
+          </h2>
+<div class="w-2 h-2 rounded-full bg-accent shrink-0 mt-1.5 shadow-[0_0_8px_#00C2E8]"></div>
+</div>
+<p class="font-body text-body text-text-secondary text-[15px] truncate mt-0.5">
+          “Which library floor is the quietest right now?”
+        </p>
+<span class="font-caption text-caption text-text-tertiary block mt-0.5">1 h ago</span>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between mt-6 mb-2">
+<span class="font-label text-caption uppercase tracking-wider text-text-tertiary">Earlier</span>
+</div>
+<div class="flex flex-col gap-space-sm">
+<!-- Read Row: Club update -->
+<div class="relative bg-surface rounded-[18px] p-3.5 shadow-[0_1px_4px_rgba(12,28,31,0.04)] transition-all active:scale-[0.99] flex items-center gap-3.5">
+<div class="relative shrink-0">
+<img alt="Debate Society podium" class="w-10 h-10 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida/ALJJyrBrng7kLwGhIhk8Wjv1_Z11Vi5676SfiVkGtvIa12Jqe7rnPL_yZw8GQr5pWF6xKs8FHNaiys4i6e0lreAPwRMnaIQNN90VtmYZC1gsaO0Quy7sqOBOBjZkHEbPMRD6lWjZm1qgVk2xndOmB5K8VYCpsBKHnAWLtTxDjUUBMSovw6Zn8-iP8rPYYv4Dz6qjcxgE1PDshJ-B0_XxhxuVSU0BiGTXK1ezXLGFtTt2SQHj9g"/>
+<div class="absolute -bottom-1 -right-1 w-4 h-4 rounded-full bg-surface-alt text-accent-fill flex items-center justify-center shadow-xs">
+<span class="material-symbols-outlined text-[10px] leading-none">forum</span>
+</div>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-baseline justify-between gap-2">
+<h2 class="font-title text-title text-text-primary text-[17px] leading-snug truncate">
+            Debate Society: practice moved to Room 210
+          </h2>
+<span class="font-caption text-caption text-text-tertiary shrink-0">Yesterday</span>
+</div>
+<p class="font-body text-body text-text-secondary text-[15px] truncate mt-0.5">
+          Thursday motion brief shared by Sara
+        </p>
+</div>
+</div>
+<!-- Read Row: Stamp achievement -->
+<div class="relative bg-surface rounded-[18px] p-3.5 shadow-[0_1px_4px_rgba(12,28,31,0.04)] transition-all active:scale-[0.99] flex items-center gap-3.5">
+<div class="w-10 h-10 rounded-full bg-surface-alt flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-warning-text text-[22px]">wb_sunny</span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-baseline justify-between gap-2">
+<h2 class="font-title text-title text-text-primary text-[17px] leading-snug truncate">
+            You earned the Early bird stamp
+          </h2>
+<span class="font-caption text-caption text-text-tertiary shrink-0">Yesterday</span>
+</div>
+<p class="font-body text-body text-text-secondary text-[15px] truncate mt-0.5">
+          Passport collection • 14 stamps total
+        </p>
+</div>
+</div>
+</div>
+<!-- Subtle Delight Tip Box -->
+<div class="mt-8 bg-surface-alt/70 rounded-[16px] p-4 flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-accent-tint flex items-center justify-center text-accent-fill shrink-0">
+<span class="material-symbols-outlined text-[18px]">notifications_active</span>
+</div>
+<div class="flex-1 min-w-0">
+<p class="font-body text-caption text-text-secondary">
+        Tip: Campus plans only alert you for events starting in under 2 hours.
+      </p>
+</div>
+</div>
+</div>
+<script>
+  // Dynamic mark-all-read interactive support
+  const markReadBtn = document.querySelector('header button.text-primary-container');
+  if (markReadBtn) {
+    markReadBtn.addEventListener('click', () => {
+      const unreadDots = document.querySelectorAll('.bg-accent.shadow-\\[0_0_8px_\\#00C2E8\\]');
+      unreadDots.forEach(dot => dot.remove());
+
+      const unreadCards = [document.getElementById('notif-1'), document.getElementById('notif-2'), document.getElementById('notif-3')];
+      unreadCards.forEach(card => {
+        if (card) {
+          card.classList.remove('bg-accent-tint');
+          card.classList.add('bg-surface');
+        }
+      });
+
+      const badge = document.querySelector('.bg-accent-tint.text-info-text');
+      if (badge) {
+        badge.textContent = 'All caught up';
+        badge.classList.remove('text-info-text', 'bg-accent-tint');
+        badge.classList.add('text-text-tertiary', 'bg-surface-alt');
+      }
+      
+      markReadBtn.textContent = 'Read';
+      markReadBtn.disabled = true;
+      markReadBtn.classList.add('opacity-40');
+    });
+  }
+</script></main></body></html>

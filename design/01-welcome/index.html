@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=393, height=852, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>Hallway - Welcome</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700&amp;family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;family=Oswald:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            hallway: {
+              bg: '#F4FBFC',
+              accent: '#00C2E8',
+              accentFill: '#00788F',
+              accentFillPressed: '#007087',
+              accentTint: '#DBF6FC',
+              support: '#FF7AB6',
+              supportStrong: '#FF529E',
+              inkPrimary: '#0C1C1F',
+              inkSecondary: '#3E5358',
+              inkTertiary: '#5A6F74',
+              divider: '#D2E4E8',
+              borderControl: '#669CA0'
+            }
+          },
+          fontFamily: {
+            display: ['Oswald', 'sans-serif'],
+            body: ['"Barlow Condensed"', 'sans-serif'],
+            arabic: ['"IBM Plex Sans Arabic"', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+<style>
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #F4FBFC;
+      color: #0C1C1F;
+      font-family: 'Barlow Condensed', sans-serif;
+      width: 393px;
+      height: 852px;
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .hero-mask {
+      mask-image: linear-gradient(to bottom, rgba(0,0,0,1) 58%, rgba(0,0,0,0) 100%);
+      -webkit-mask-image: linear-gradient(to bottom, rgba(0,0,0,1) 58%, rgba(0,0,0,0) 100%);
+    }
+  </style>
+</head>
+<body class="bg-[#F4FBFC] text-[#0C1C1F] flex flex-col justify-between">
+<!-- Top Status bar placeholder for realistic spacing (59px) -->
+<div class="absolute top-0 left-0 right-0 h-[59px] z-20 flex justify-between items-center px-7 pointer-events-none text-white drop-shadow-[0_1px_2px_rgba(0,0,0,0.6)]">
+<span class="font-display font-medium text-[15px] tracking-tight">9:41</span>
+<div class="flex items-center space-x-2">
+<!-- Signal -->
+<svg class="w-4 h-4 fill-current" viewbox="0 0 24 24"><path d="M12 3c-4.97 0-9 4.03-9 9 0 2.12.74 4.07 1.97 5.61L12 22l7.03-4.39C20.26 16.07 21 14.12 21 12c0-4.97-4.03-9-9-9z" opacity="0"></path></svg>
+<div class="flex space-x-1 items-end h-3">
+<span class="w-[3px] h-1.5 bg-current rounded-sm"></span>
+<span class="w-[3px] h-2 bg-current rounded-sm"></span>
+<span class="w-[3px] h-2.5 bg-current rounded-sm"></span>
+<span class="w-[3px] h-3 bg-current rounded-sm"></span>
+</div>
+<!-- Wifi -->
+<svg class="w-4 h-4 fill-current" viewbox="0 0 24 24"><path d="M12 4C7.31 4 3.07 5.9 0 8.98L12 21 24 8.98C20.93 5.9 16.69 4 12 4z"></path></svg>
+<!-- Battery -->
+<div class="w-6 h-3 border border-current rounded-[3px] p-[1px] flex items-center">
+<div class="w-4 h-full bg-current rounded-[1px]"></div>
+</div>
+</div>
+</div>
+<!-- Hero Photo Area (top 55% of the screen with soft fade to #F4FBFC) -->
+<div class="relative w-full h-[55%] overflow-hidden hero-mask flex-shrink-0 bg-stone-300">
+<img alt="Four diverse university students laughing on campus steps at golden hour" class="w-full h-full object-cover object-center transform scale-105" src="../assets/images/welcome-hero.jpg"/>
+<!-- Subtle gradient overlay to protect status bar and enhance contrast -->
+<div class="absolute inset-0 bg-gradient-to-b from-black/40 via-transparent to-[#F4FBFC]"></div>
+<!-- Small university badge pill at top left under status bar -->
+<div class="absolute top-[68px] left-5 z-10 flex items-center gap-1.5 px-3 py-1 bg-white/90 backdrop-blur-md rounded-full border border-white/40 shadow-sm">
+<span class="w-2 h-2 rounded-full bg-[#00C2E8]"></span>
+<span class="font-body font-semibold text-[13px] tracking-wide text-[#00788F] uppercase">Coastline University</span>
+</div>
+</div>
+<!-- Content Card Section (Bottom 45%) -->
+<div class="relative flex-1 flex flex-col justify-between px-6 pt-1 pb-[38px] z-10 -mt-10">
+<!-- Brand & Copy Group -->
+<div class="flex flex-col items-center text-center">
+<!-- App Name Display -->
+<div class="flex items-center gap-2 mb-1.5">
+<div class="w-7 h-7 rounded-xl bg-gradient-to-br from-[#00788F] to-[#007087] flex items-center justify-center shadow-sm">
+<svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" viewbox="0 0 24 24">
+<path d="M4 20h16M4 4h16M9 4v16M15 4v16"></path>
+</svg>
+</div>
+<h1 class="font-display font-bold text-[36px] tracking-tight text-[#00788F] leading-none uppercase">
+          Hallway
+        </h1>
+</div>
+<!-- Headline -->
+<h2 class="font-display font-semibold text-[23px] text-[#0C1C1F] leading-tight max-w-[310px] mb-2 tracking-tight">
+        See what is happening on campus right now
+      </h2>
+<!-- Subline -->
+<p class="font-body font-normal text-[17px] text-[#3E5358] leading-snug max-w-[280px]">
+        Meet people in real life, not just online.
+      </p>
+<!-- Language Segmented Control -->
+<div class="mt-4 p-1 bg-[#E6F4F7] rounded-full flex items-center gap-1 border border-[#D2E4E8]">
+<!-- English (Selected) -->
+<button class="px-5 py-1.5 rounded-full bg-[#00788F] text-white font-body font-semibold text-[14px] shadow-sm flex items-center gap-1.5 transition-all">
+<svg class="w-3.5 h-3.5 stroke-white" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+<circle cx="12" cy="12" r="10"></circle>
+<line x1="2" x2="22" y1="12" y2="12"></line>
+<path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+</svg>
+<span>English</span>
+</button>
+<!-- Arabic (Unselected) -->
+<button class="px-5 py-1.5 rounded-full text-[#3E5358] hover:text-[#0C1C1F] font-arabic font-medium text-[14px] transition-all">
+<span>العربية</span>
+</button>
+</div>
+</div>
+<!-- Actions Group -->
+<div class="flex flex-col gap-2.5 w-full mt-3">
+<!-- Primary Pill Button -->
+<button class="w-full h-[52px] rounded-full bg-[#00788F] active:bg-[#007087] text-white font-body font-semibold text-[16px] tracking-wide shadow-[0_4px_16px_rgba(0,120,143,0.24)] flex items-center justify-center transition-all">
+        Get started
+      </button>
+<!-- Text Button -->
+<button class="w-full py-2.5 text-center text-[#00788F] font-body font-semibold text-[15px] hover:underline active:opacity-75 transition-all">
+        I already have an account
+      </button>
+</div>
+<!-- iOS Home Indicator clear area (~34px) -->
+<div class="w-full flex justify-center pt-2">
+<div class="w-32 h-1 bg-[#0C1C1F]/20 rounded-full"></div>
+</div>
+</div>
+</body>
+</html>

@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>Profile Setup - Hallway</title>
+<!-- Google Fonts: Oswald (Titles) & Barlow Condensed (Body/UI) -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700&amp;family=Oswald:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS v3 -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            appBg: '#F4FBFC',
+            textPrimary: '#0C1C1F',
+            textSecondary: '#3E5358',
+            appBorder: '#669CA0',
+            accentFill: '#00788F',
+            accentTint: '#DBF6FC',
+            surface: '#FFFFFF',
+          },
+          fontFamily: {
+            oswald: ['Oswald', 'sans-serif'],
+            barlow: ['"Barlow Condensed"', 'sans-serif'],
+          },
+          boxShadow: {
+            cta: '0 8px 20px -4px rgba(0, 120, 143, 0.35)',
+            subtle: '0 2px 6px rgba(12, 28, 31, 0.05)',
+          }
+        }
+      }
+    }
+  </script>
+<style data-purpose="base-typography">
+    body {
+      font-family: 'Barlow Condensed', sans-serif;
+      background-color: #E2ECEF;
+      color: #0C1C1F;
+      -webkit-font-smoothing: antialiased;
+    }
+    .font-display {
+      font-family: 'Oswald', sans-serif;
+      letter-spacing: 0.03em;
+    }
+    /* Hide scrollbar for clean iOS feel */
+    ::-webkit-scrollbar {
+      display: none;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex items-center justify-center p-0 sm:p-4">
+<!-- BEGIN: PhoneContainer -->
+<!-- 393px width by 852px height simulation container -->
+<main class="w-full max-w-[393px] h-[852px] bg-appBg flex flex-col justify-between relative shadow-2xl sm:rounded-[44px] overflow-hidden border border-[#D5E6E9]">
+<!-- Scrollable Content Wrapper -->
+<div class="flex-1 overflow-y-auto px-6 pt-12 pb-4">
+<!-- BEGIN: TopBar -->
+<header class="flex items-center justify-between mb-3" data-purpose="top-navigation">
+<!-- Back Button -->
+<button aria-label="Go Back" class="w-10 h-10 -ml-1 rounded-full flex items-center justify-center text-textPrimary hover:bg-black/5 active:scale-95 transition-all" type="button">
+<svg class="w-6 h-6 stroke-current" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" viewbox="0 0 24 24">
+<path d="M15 18l-6-6 6-6"></path>
+</svg>
+</button>
+<!-- Step Indicator Pill -->
+<div class="px-3.5 py-1 bg-accentTint rounded-full flex items-center justify-center">
+<span class="text-[12px] font-bold text-accentFill font-barlow tracking-wider uppercase">STEP 2 OF 2</span>
+</div>
+</header>
+<!-- END: TopBar -->
+<!-- BEGIN: ProgressBar -->
+<div class="w-full h-1.5 bg-accentTint rounded-full overflow-hidden mb-6" data-purpose="progress-container">
+<!-- 100% completed for step 2 of 2 -->
+<div class="h-full bg-accentFill w-full rounded-full"></div>
+</div>
+<!-- END: ProgressBar -->
+<!-- BEGIN: HeaderSection -->
+<section class="mb-6" data-purpose="screen-title">
+<h1 class="text-3xl font-display font-bold uppercase text-textPrimary leading-tight">YOUR PROFILE</h1>
+<p class="text-[16px] text-textSecondary font-medium font-barlow mt-0.5">Introduce yourself to campus</p>
+</section>
+<!-- END: HeaderSection -->
+<!-- BEGIN: AvatarSection -->
+<section class="flex justify-center mb-6" data-purpose="user-avatar-upload">
+<div class="relative w-24 h-24">
+<!-- Real student portrait avatar -->
+<img alt="Noor Haddad smiling in cream hijab" class="w-24 h-24 rounded-full object-cover border-2 border-surface shadow-subtle" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC9kROh2e3eVecTRM8FBBplS5ULqm_2P6kujjAMAUdlup6okXMCkTb90MxF3DD1gXsq6AlKwBwXI8ymLdKOI8Y06RdQS37zcEMWpexThlNpT_5MQ4iXbx63OYtzFsFxrEGSBJIs1tF_90MtcUVWlwUfLms4LkYpxzAAq9U3PYpaCLNWXc3w-Tm-PXvgsR966YJsI_vIdqD8qDQGXuiMboI5IDSknZzzhJyaaZPFSeZ41jvzzvRPaP2A5FPTjtGAWNVi"/>
+<!-- Camera edit badge -->
+<button aria-label="Change photo" class="absolute bottom-0 right-0 w-8 h-8 rounded-full bg-accentFill text-surface flex items-center justify-center border-2 border-surface shadow hover:bg-opacity-95 active:scale-90 transition-transform" type="button">
+<svg class="w-4 h-4 fill-none stroke-current" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" viewbox="0 0 24 24">
+<path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+<circle cx="12" cy="13" r="4"></circle>
+</svg>
+</button>
+</div>
+</section>
+<!-- END: AvatarSection -->
+<!-- BEGIN: FormFields -->
+<form class="space-y-4" data-purpose="profile-form" onsubmit="event.preventDefault();">
+<!-- Name Input -->
+<div class="space-y-1.5">
+<label class="block text-[14px] font-semibold text-textPrimary tracking-wide font-barlow" for="full-name">
+            Full name
+          </label>
+<input class="w-full h-[52px] px-4 rounded-[12px] bg-surface border border-appBorder text-textPrimary text-[16px] font-medium font-barlow focus:border-accentFill focus:ring-1 focus:ring-accentFill outline-none transition-colors" id="full-name" type="text" value="Noor Haddad"/>
+</div>
+<!-- Major Input -->
+<div class="space-y-1.5">
+<label class="block text-[14px] font-semibold text-textPrimary tracking-wide font-barlow" for="major">
+            Major
+          </label>
+<input class="w-full h-[52px] px-4 rounded-[12px] bg-surface border border-appBorder text-textPrimary text-[16px] font-medium font-barlow focus:border-accentFill focus:ring-1 focus:ring-accentFill outline-none transition-colors" id="major" type="text" value="Computer Science"/>
+</div>
+<!-- Year of Study Section -->
+<div class="space-y-1.5 pt-1">
+<label class="block text-[14px] font-semibold text-textPrimary tracking-wide font-barlow">
+            Year of study
+          </label>
+<div aria-label="Year of study" class="grid grid-cols-4 gap-2" role="radiogroup">
+<!-- Year 1 (Unselected) -->
+<button class="h-10 rounded-full bg-accentTint text-accentFill text-[13px] font-semibold tracking-wide flex items-center justify-center active:scale-95 transition-all" type="button">
+              Year 1
+            </button>
+<!-- Year 2 (Unselected) -->
+<button class="h-10 rounded-full bg-accentTint text-accentFill text-[13px] font-semibold tracking-wide flex items-center justify-center active:scale-95 transition-all" type="button">
+              Year 2
+            </button>
+<!-- Year 3 (Selected) -->
+<button class="h-10 rounded-full bg-accentFill text-surface text-[14px] font-semibold tracking-wide flex items-center justify-center shadow-sm" type="button">
+              Year 3
+            </button>
+<!-- Year 4 (Unselected) -->
+<button class="h-10 rounded-full bg-accentTint text-accentFill text-[13px] font-semibold tracking-wide flex items-center justify-center active:scale-95 transition-all" type="button">
+              Year 4
+            </button>
+</div>
+</div>
+<!-- Interests Section -->
+<div class="space-y-2 pt-1">
+<div class="flex items-baseline space-x-1.5">
+<span class="text-[14px] font-semibold text-textPrimary tracking-wide font-barlow">Interests</span>
+<span class="text-[13px] text-textSecondary font-normal font-barlow">(pick at least 3)</span>
+</div>
+<!-- Interest Tags Flex Cloud -->
+<div class="flex flex-wrap gap-2 pt-0.5" data-purpose="interest-chips">
+<!-- Coffee (Selected) -->
+<button class="px-4 py-2 rounded-full bg-accentFill text-surface text-[13px] font-semibold tracking-wide active:scale-95 transition-transform" type="button">
+              Coffee
+            </button>
+<!-- Football (Unselected) -->
+<button class="px-4 py-2 rounded-full bg-accentTint text-accentFill text-[13px] font-semibold tracking-wide active:scale-95 transition-transform" type="button">
+              Football
+            </button>
+<!-- Design (Selected) -->
+<button class="px-4 py-2 rounded-full bg-accentFill text-surface text-[13px] font-semibold tracking-wide active:scale-95 transition-transform" type="button">
+              Design
+            </button>
+<!-- Debate (Unselected) -->
+<button class="px-4 py-2 rounded-full bg-accentTint text-accentFill text-[13px] font-semibold tracking-wide active:scale-95 transition-transform" type="button">
+              Debate
+            </button>
+<!-- Hiking (Unselected) -->
+<button class="px-4 py-2 rounded-full bg-accentTint text-accentFill text-[13px] font-semibold tracking-wide active:scale-95 transition-transform" type="button">
+              Hiking
+            </button>
+<!-- Gaming (Selected) -->
+<button class="px-4 py-2 rounded-full bg-accentFill text-surface text-[13px] font-semibold tracking-wide active:scale-95 transition-transform" type="button">
+              Gaming
+            </button>
+<!-- Photography (Unselected) -->
+<button class="px-4 py-2 rounded-full bg-accentTint text-accentFill text-[13px] font-semibold tracking-wide active:scale-95 transition-transform" type="button">
+              Photography
+            </button>
+<!-- Volunteering (Unselected) -->
+<button class="px-4 py-2 rounded-full bg-accentTint text-accentFill text-[13px] font-semibold tracking-wide active:scale-95 transition-transform" type="button">
+              Volunteering
+            </button>
+</div>
+</div>
+</form>
+<!-- END: FormFields -->
+</div>
+<!-- BEGIN: BottomCTA -->
+<footer class="px-6 pb-2 pt-2 bg-gradient-to-t from-appBg via-appBg to-transparent" data-purpose="screen-footer">
+<!-- Primary Finish Button -->
+<button class="w-full h-[52px] rounded-full bg-accentFill hover:bg-[#00667a] active:scale-[0.98] transition-all text-surface font-display font-semibold text-[17px] tracking-wider uppercase flex items-center justify-center shadow-cta" type="button">
+        Finish
+      </button>
+<!-- Standard iOS Home Indicator -->
+<div aria-hidden="true" class="w-full flex justify-center pt-5 pb-2">
+<div class="w-32 h-1 bg-textPrimary/25 rounded-full"></div>
+</div>
+</footer>
+<!-- END: BottomCTA -->
+</main>
+<!-- END: PhoneContainer -->
+</body></html>

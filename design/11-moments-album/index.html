@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Oswald:wght@500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;background-color:#F4FBFC;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "secondary": "#00677d", "surface-variant": "#dde4e5", "on-surface-variant": "#3e484c", "surface-container-highest": "#dde4e5", "support": "#FF7AB6", "surface": "#FFFFFF", "text-secondary": "#3E5358", "on-tertiary": "#ffffff", "warning-text": "#A75906", "surface-tint": "#00687c", "inverse-on-surface": "#ebf2f3", "danger-bg": "#FBE5E5", "info-text": "#00748A", "success-bg": "#E3F4E9", "surface-container-lowest": "#ffffff", "text-primary": "#0C1C1F", "on-tertiary-container": "#ffecf1", "surface-container": "#e8eff0", "secondary-container": "#3bd7fe", "on-surface": "#161d1e", "accent-fill": "#00788F", "on-tertiary-fixed": "#3e0022", "tertiary-container": "#b8417b", "divider": "#D2E4E8", "on-primary-container": "#dbf5ff", "secondary-fixed-dim": "#3bd7fe", "primary-container": "#00788f", "on-secondary-container": "#005a6d", "inverse-primary": "#7cd3ec", "primary-fixed": "#b0ecff", "support-strong": "#FF529E", "surface-bright": "#f4fbfc", "surface-alt": "#E6F4F7", "surface-container-low": "#eef5f6", "primary-fixed-dim": "#7cd3ec", "tertiary-fixed-dim": "#ffb0ce", "on-secondary-fixed": "#001f27", "on-primary-fixed": "#001f27", "tertiary": "#992762", "on-primary-fixed-variant": "#004e5e", "on-error-container": "#93000a", "outline-variant": "#bec8cc", "on-error": "#ffffff", "error-container": "#ffdad6", "success-text": "#0E7C3A", "primary": "#005e70", "on-primary": "#ffffff", "info-bg": "#E0EFF2", "on-background": "#161d1e", "text-tertiary": "#5A6F74", "on-tertiary-fixed-variant": "#861653", "warning-bg": "#FAEFE1", "surface-dim": "#d4dbdc", "surface-container-high": "#e2e9ea", "tertiary-fixed": "#ffd9e5", "on-secondary": "#ffffff", "error": "#ba1a1a", "background": "#F4FBFC", "accent-tint": "#DBF6FC", "accent": "#00C2E8", "control-border": "#669CA0", "secondary-fixed": "#b2ebff", "danger-text": "#CE2020", "outline": "#6e797c", "accent-pressed": "#007087", "inverse-surface": "#2b3233", "on-secondary-fixed-variant": "#004e5e" }, "borderRadius": { "DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px" }, "spacing": { "space-2xl": "2rem", "space-md": "0.75rem", "margin": "1.25rem", "space-lg": "1rem", "space-sm": "0.5rem", "space-xs": "0.25rem", "space-xl": "1.5rem", "gutter": "1rem" }, "fontFamily": { "caption": ["Barlow Condensed"], "body": ["Barlow Condensed"], "title": ["Barlow Condensed"], "display": ["Oswald"], "label": ["Barlow Condensed"] }, "fontSize": { "caption": ["13px", { "lineHeight": "16px", "fontWeight": "500" }], "body": ["16px", { "lineHeight": "22px", "fontWeight": "400" }], "title": ["20px", { "lineHeight": "26px", "fontWeight": "600" }], "display": ["32px", { "lineHeight": "40px", "fontWeight": "600" }], "label": ["14px", { "lineHeight": "18px", "fontWeight": "600" }] } } } };</script></head><body class="bg-background font-body text-body text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 px-margin flex items-center justify-between"><button aria-label="Go back" class="w-11 h-11 -ml-space-xs rounded-full flex items-center justify-center text-text-primary hover:bg-surface-variant/40 transition-colors" onclick="history.back()" type="button"><span class="material-symbols-outlined text-[24px]">arrow_back</span></button><h1 class="text-title font-title text-text-primary text-center truncate px-space-sm flex-1">Moments Event Album</h1><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></header><main class="flex-1 flex flex-col relative w-full pt-16 bg-background pb-safe"><div class="flex flex-col w-full pb-24">
+<!-- Page Header & Album Summary -->
+<div class="px-margin pt-space-md pb-space-lg flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<h2 class="font-display text-display text-text-primary uppercase tracking-tight">Moments</h2>
+<div class="flex items-center gap-1.5 bg-surface-alt px-space-md py-1 rounded-full">
+<span class="w-2 h-2 rounded-full bg-accent animate-pulse"></span>
+<span class="font-caption text-caption text-info-text font-semibold">Live Fair</span>
+</div>
+</div>
+<p class="font-body text-body text-text-secondary">
+      Spring Food Fair • <span class="font-medium text-text-primary">46 moments</span> from 19 people
+    </p>
+<!-- Filter & Segment Pills -->
+<div class="flex items-center gap-2 pt-space-sm overflow-x-auto no-scrollbar">
+<button class="h-8 px-space-md rounded-full bg-accent-fill text-on-primary font-label text-label flex items-center justify-center shadow-sm shrink-0 transition-transform active:scale-95" type="button">
+        All (46)
+      </button>
+<button class="h-8 px-space-md rounded-full bg-accent-tint text-accent-fill font-label text-label flex items-center gap-1 shrink-0 transition-transform active:scale-95" type="button">
+<span class="material-symbols-outlined text-[16px]">videocam</span>
+        Videos (12)
+      </button>
+<button class="h-8 px-space-md rounded-full bg-accent-tint text-accent-fill font-label text-label flex items-center gap-1 shrink-0 transition-transform active:scale-95" type="button">
+<span class="material-symbols-outlined text-[16px]">photo_camera</span>
+        Photos (34)
+      </button>
+<!-- Attendees Facepile Snippet -->
+<div class="flex items-center pl-2 ml-auto shrink-0">
+<div class="flex -space-x-2">
+<img alt="Noor Haddad" class="w-6 h-6 rounded-full object-cover shadow-sm bg-surface" src="https://lh3.googleusercontent.com/aida/ALJJyrB0qpvICSPCCK-E1uk169oxaSDC25sPGhQLkOomSspR5z6eK2lJEZY-0ge9W9XbdvPggp-5WhcrWUH3MHYShTrvWM58WqYNCxEbaKvPSL5sdrMmnTXpRZCZFSvNkhooeiaMbHaOYHeQAe_q3XxpLKrtywI49cEONnREJQBGItvMPmn_zCThKuJyynPxKyAMnJTAtd8eGO8OaN-Vem8KYAiy80cVmaLLjB2pd0iu_YG3DQ"/>
+<img alt="Omar Saleh" class="w-6 h-6 rounded-full object-cover shadow-sm bg-surface" src="https://lh3.googleusercontent.com/aida/ALJJyrCOyfZS2npTleI4FqDeM9XNWP-J2CoU9X5m9eiToCKnz60ktYQocy_czKs9CAHkcDKjnZAx1242SIa1DRk7sZB275lXS3CYl4CEz8lt76aTmgryols8fkc55kDMvT35Z3w-tJ6kV6fjQ9IapAGdGnQPP1o-GqKCr4jQpmCJz-Od-8M4LfOQ-uibXDuM00cGsmBaiyBz7sKZTFyi9te_qLPCETQRiCwVwWiIHiC0J9rCoLo"/>
+<div class="w-6 h-6 rounded-full bg-surface-variant flex items-center justify-center text-[10px] font-caption text-text-secondary font-bold">
+            +17
+          </div>
+</div>
+</div>
+</div>
+</div>
+<!-- Organic Two-Column Masonry Grid -->
+<div class="px-margin grid grid-cols-2 gap-3 items-start">
+<!-- LEFT COLUMN -->
+<div class="flex flex-col gap-3">
+<!-- Tile 1: Food stalls twilight (Taller portrait) -->
+<div class="relative w-full rounded-DEFAULT overflow-hidden bg-surface shadow-[0_2px_8px_rgba(12,28,31,0.06)] group">
+<img alt="Outdoor night food stalls with glowing string lights" class="w-full h-64 object-cover block transition-transform duration-300 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwQsjbHWI3DFDlVuOBhlS35-bTpAFeM3Uy0jjT8qzE_kuPwws2O9kowxdhJJ_Ms2acE9-FDUbp53qw2ZI1RLnkI9dTJHS5L1krBOUKgi2OJ8J4pbl2xl1GTK7UMt4181KpBoZPaEliBMIJ-brKRByui8hm5rAWFXG-HflkWiJt1qsWTMgQ5SUxRecdvGm2l8vz8XKMp42M3eAwDtaWRcsHAPxk-fNdm-zd3T-7THe3E4Ve7G1juXw8PaFn0WD5Kvhc"/>
+<!-- Gradient Scrim for readable badges -->
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-black/20 pointer-events-none"></div>
+<!-- Video Badge '0:12' -->
+<div class="absolute top-2.5 left-2.5 flex items-center gap-1 px-2 py-0.5 rounded-full bg-black/65 backdrop-blur-md">
+<span class="material-symbols-outlined text-white text-[14px]">play_arrow</span>
+<span class="font-caption text-caption text-white font-medium">0:12</span>
+</div>
+<!-- Contributor Badge -->
+<div class="absolute bottom-2.5 left-2.5 flex items-center gap-1.5">
+<img alt="Noor Haddad" class="w-6 h-6 rounded-full object-cover shadow-sm bg-surface" src="https://lh3.googleusercontent.com/aida/ALJJyrB0qpvICSPCCK-E1uk169oxaSDC25sPGhQLkOomSspR5z6eK2lJEZY-0ge9W9XbdvPggp-5WhcrWUH3MHYShTrvWM58WqYNCxEbaKvPSL5sdrMmnTXpRZCZFSvNkhooeiaMbHaOYHeQAe_q3XxpLKrtywI49cEONnREJQBGItvMPmn_zCThKuJyynPxKyAMnJTAtd8eGO8OaN-Vem8KYAiy80cVmaLLjB2pd0iu_YG3DQ"/>
+<span class="font-caption text-caption text-white font-semibold drop-shadow-sm truncate max-w-[80px]">Noor H.</span>
+</div>
+<!-- Quick Reaction Pill -->
+<button aria-label="Like moment" class="absolute bottom-2.5 right-2.5 w-7 h-7 rounded-full bg-black/40 backdrop-blur-md flex items-center justify-center text-white active:scale-90 transition-transform" type="button">
+<span class="material-symbols-outlined text-[16px]">favorite</span>
+</button>
+</div>
+<!-- Tile 2: Desserts and boba (Square aspect) -->
+<div class="relative w-full rounded-DEFAULT overflow-hidden bg-surface shadow-[0_2px_8px_rgba(12,28,31,0.06)] group">
+<img alt="Students holding artisanal desserts and boba drinks" class="w-full h-44 object-cover block transition-transform duration-300 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCwM0yE4S9bSMwpysGDvCqB0jKwl4ZVZ7KqMmW07MqR56D_OMZzNeVdnmp0jlHHE-fw27BGf8AGtxEjae1zK_-_TUFMNl5aN-7pERw9ywzPnEq95rfJr5lRdPckhmtFUiAbPhNJxDkXxBnXM4FyjLOQfpkQPcHB06vGwc7Lkv1rcsyny18qaS3KBOWjOSAV_RcVkPRlyJ9eZS2EZnnf9fVPYfwYbNEXJAuH4FFmfMCk8_B8HS-zkdiUVFA_f-omdp9K"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent pointer-events-none"></div>
+<!-- Contributor Avatar -->
+<div class="absolute bottom-2.5 left-2.5 flex items-center gap-1.5">
+<img alt="Omar Saleh" class="w-6 h-6 rounded-full object-cover shadow-sm bg-surface" src="https://lh3.googleusercontent.com/aida/ALJJyrCOyfZS2npTleI4FqDeM9XNWP-J2CoU9X5m9eiToCKnz60ktYQocy_czKs9CAHkcDKjnZAx1242SIa1DRk7sZB275lXS3CYl4CEz8lt76aTmgryols8fkc55kDMvT35Z3w-tJ6kV6fjQ9IapAGdGnQPP1o-GqKCr4jQpmCJz-Od-8M4LfOQ-uibXDuM00cGsmBaiyBz7sKZTFyi9te_qLPCETQRiCwVwWiIHiC0J9rCoLo"/>
+<span class="font-caption text-caption text-white font-semibold drop-shadow-sm truncate max-w-[85px]">Omar S.</span>
+</div>
+<button aria-label="Like moment" class="absolute bottom-2.5 right-2.5 w-7 h-7 rounded-full bg-black/40 backdrop-blur-md flex items-center justify-center text-white active:scale-90 transition-transform" type="button">
+<span class="material-symbols-outlined text-[16px]">favorite</span>
+</button>
+</div>
+<!-- Tile 3: Lanterns at dusk -->
+<div class="relative w-full rounded-DEFAULT overflow-hidden bg-surface shadow-[0_2px_8px_rgba(12,28,31,0.06)] group">
+<img alt="Glowing colorful paper lanterns hanging under trees" class="w-full h-48 object-cover block transition-transform duration-300 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA4QFmp_uAIYGsVpHQiBJ_W4K4MZRdDKlYqirf-yc9D4KCRZ8IHwp4CTW-SFNJYO3GgtXXBR05BHXVxSRBHp9wYelYAdgYoi1nI7mO3Nnw9SJbI4j-rL9dh7pn7PMZl6B09KMLYAiVzTA51ijChJYzNtwxjTXPhrqlpG0KMTq9Y9wiEYaRozIYqhzFCnnM7MeZMq1OFdBCqQ47zeBExf25mGslPNqW1gKbK0Z3Ozy6jNeOZurPoTM5_N64TTHvWb6VZ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent pointer-events-none"></div>
+<!-- Contributor Avatar -->
+<div class="absolute bottom-2.5 left-2.5 flex items-center gap-1.5">
+<img alt="Lina Farouk" class="w-6 h-6 rounded-full object-cover shadow-sm bg-surface" src="https://lh3.googleusercontent.com/aida/ALJJyrB0qpvICSPCCK-E1uk169oxaSDC25sPGhQLkOomSspR5z6eK2lJEZY-0ge9W9XbdvPggp-5WhcrWUH3MHYShTrvWM58WqYNCxEbaKvPSL5sdrMmnTXpRZCZFSvNkhooeiaMbHaOYHeQAe_q3XxpLKrtywI49cEONnREJQBGItvMPmn_zCThKuJyynPxKyAMnJTAtd8eGO8OaN-Vem8KYAiy80cVmaLLjB2pd0iu_YG3DQ"/>
+<span class="font-caption text-caption text-white font-semibold drop-shadow-sm truncate max-w-[85px]">Lina F.</span>
+</div>
+<button aria-label="Like moment" class="absolute bottom-2.5 right-2.5 w-7 h-7 rounded-full bg-black/40 backdrop-blur-md flex items-center justify-center text-white active:scale-90 transition-transform" type="button">
+<span class="material-symbols-outlined text-[16px]">favorite</span>
+</button>
+</div>
+</div>
+<!-- RIGHT COLUMN -->
+<div class="flex flex-col gap-3">
+<!-- Tile 4: Campus steps group candid (Medium height) -->
+<div class="relative w-full rounded-DEFAULT overflow-hidden bg-surface shadow-[0_2px_8px_rgba(12,28,31,0.06)] group">
+<img alt="Four diverse university students laughing sitting on campus steps" class="w-full h-52 object-cover block transition-transform duration-300 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida/ALJJyrBIlb3GLCss5S7dDBZXe37Ztwg-lZYJ7bE2ztgxsIwK_JvAoxtdhwVvnbyIHcilG3aS9yWTiwIp6NX69uzHyqH9SqDlEVLHTwzX74R52zuGPh8pC7zkD2TiHfoxGWFnZHbUb8OqdvQj3YCbrB-RY3J9ERfi5mMSMJCxuKSBLCrgtNZyMBqTzV89JG8Q4rsndNTaIYht-zpTfhval1aVO1nng2JFV6SoYN-RJH6paF-EDQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent pointer-events-none"></div>
+<!-- Contributor Avatar -->
+<div class="absolute bottom-2.5 left-2.5 flex items-center gap-1.5">
+<img alt="Yusuf Rahman" class="w-6 h-6 rounded-full object-cover shadow-sm bg-surface" src="https://lh3.googleusercontent.com/aida/ALJJyrCOyfZS2npTleI4FqDeM9XNWP-J2CoU9X5m9eiToCKnz60ktYQocy_czKs9CAHkcDKjnZAx1242SIa1DRk7sZB275lXS3CYl4CEz8lt76aTmgryols8fkc55kDMvT35Z3w-tJ6kV6fjQ9IapAGdGnQPP1o-GqKCr4jQpmCJz-Od-8M4LfOQ-uibXDuM00cGsmBaiyBz7sKZTFyi9te_qLPCETQRiCwVwWiIHiC0J9rCoLo"/>
+<span class="font-caption text-caption text-white font-semibold drop-shadow-sm truncate max-w-[85px]">Yusuf R.</span>
+</div>
+<button aria-label="Like moment" class="absolute bottom-2.5 right-2.5 w-7 h-7 rounded-full bg-black/40 backdrop-blur-md flex items-center justify-center text-white active:scale-90 transition-transform" type="button">
+<span class="material-symbols-outlined text-[16px]">favorite</span>
+</button>
+</div>
+<!-- Tile 5: Street food grill skewers (Video tile 0:09) -->
+<div class="relative w-full rounded-DEFAULT overflow-hidden bg-surface shadow-[0_2px_8px_rgba(12,28,31,0.06)] group">
+<img alt="Outdoor grill skewers with barbecue smoke and glowing embers" class="w-full h-64 object-cover block transition-transform duration-300 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBMpE1NIBeMii_eFhv2KbLFKLn5aUcRBRK2qeNn1iGHfroXdQlMyXcKeJvPS2ZCxQyd9ZlvroILWeecqPolXQ4C6AkWJ2UbMikC63I7ppmld8Z23d64pAb7OWtzBWt1Qcr1RYh1O1QVSiiJemUuFZ_NX5P_MJ-BjnOfaY1pkpZJOpVP2m0SnNRs-rUrVmUtrotxL1FnWIHfTrouMJbQD5pOMTVyvEz3n4XNkA_8_6K92ssym2UNWC68FncvX7GHi8Mr"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-black/20 pointer-events-none"></div>
+<!-- Video Badge '0:09' -->
+<div class="absolute top-2.5 left-2.5 flex items-center gap-1 px-2 py-0.5 rounded-full bg-black/65 backdrop-blur-md">
+<span class="material-symbols-outlined text-white text-[14px]">play_arrow</span>
+<span class="font-caption text-caption text-white font-medium">0:09</span>
+</div>
+<!-- Contributor Avatar -->
+<div class="absolute bottom-2.5 left-2.5 flex items-center gap-1.5">
+<img alt="Noor Haddad" class="w-6 h-6 rounded-full object-cover shadow-sm bg-surface" src="https://lh3.googleusercontent.com/aida/ALJJyrB0qpvICSPCCK-E1uk169oxaSDC25sPGhQLkOomSspR5z6eK2lJEZY-0ge9W9XbdvPggp-5WhcrWUH3MHYShTrvWM58WqYNCxEbaKvPSL5sdrMmnTXpRZCZFSvNkhooeiaMbHaOYHeQAe_q3XxpLKrtywI49cEONnREJQBGItvMPmn_zCThKuJyynPxKyAMnJTAtd8eGO8OaN-Vem8KYAiy80cVmaLLjB2pd0iu_YG3DQ"/>
+<span class="font-caption text-caption text-white font-semibold drop-shadow-sm truncate max-w-[85px]">Noor H.</span>
+</div>
+<button aria-label="Like moment" class="absolute bottom-2.5 right-2.5 w-7 h-7 rounded-full bg-black/40 backdrop-blur-md flex items-center justify-center text-white active:scale-90 transition-transform" type="button">
+<span class="material-symbols-outlined text-[16px]">favorite</span>
+</button>
+</div>
+<!-- Tile 6: POV Karak tea cafe hangout (Taller vertical frame) -->
+<div class="relative w-full rounded-DEFAULT overflow-hidden bg-surface shadow-[0_2px_8px_rgba(12,28,31,0.06)] group">
+<img alt="Students laughing around a cozy cafe table with steaming Karak chai" class="w-full h-56 object-cover block transition-transform duration-300 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida/ALJJyrBvyKYHPXQoVke2AdImtgy-4eSFzTF8lGvwbwuj3zwZAiDIZjEpgIohGQBiMqNRACEVjylC_9QmExWRznnsY7uO2J-wQSRRbOLctrlqo2Ckqj8UnovYD9tpcFd8AWDvVIq5MNiqZv_ycTRZPNn2Cu9EuU_sPqjWnZtOuQDpeYMvFxcyiMoVRzegaNB6qJRUpyPEbeQG84ZtUfel8IpjWWF0f_wMNfFqj32EVtvX6GTG95M"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent pointer-events-none"></div>
+<!-- Contributor Avatar -->
+<div class="absolute bottom-2.5 left-2.5 flex items-center gap-1.5">
+<img alt="Omar Saleh" class="w-6 h-6 rounded-full object-cover shadow-sm bg-surface" src="https://lh3.googleusercontent.com/aida/ALJJyrCOyfZS2npTleI4FqDeM9XNWP-J2CoU9X5m9eiToCKnz60ktYQocy_czKs9CAHkcDKjnZAx1242SIa1DRk7sZB275lXS3CYl4CEz8lt76aTmgryols8fkc55kDMvT35Z3w-tJ6kV6fjQ9IapAGdGnQPP1o-GqKCr4jQpmCJz-Od-8M4LfOQ-uibXDuM00cGsmBaiyBz7sKZTFyi9te_qLPCETQRiCwVwWiIHiC0J9rCoLo"/>
+<span class="font-caption text-caption text-white font-semibold drop-shadow-sm truncate max-w-[85px]">Omar S.</span>
+</div>
+<button aria-label="Like moment" class="absolute bottom-2.5 right-2.5 w-7 h-7 rounded-full bg-black/40 backdrop-blur-md flex items-center justify-center text-white active:scale-90 transition-transform" type="button">
+<span class="material-symbols-outlined text-[16px]">favorite</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Micro-interactive Toast notification on interaction -->
+<div class="fixed top-20 left-1/2 -translate-x-1/2 bg-on-surface/90 text-surface px-4 py-2 rounded-full font-caption text-caption shadow-lg opacity-0 transition-opacity pointer-events-none z-50 flex items-center gap-1.5" id="toast">
+<span class="material-symbols-outlined text-[16px] text-accent">favorite</span>
+<span>Moment saved to your recap!</span>
+</div>
+<!-- Sticky Bottom Floating Action Container -->
+<div class="fixed bottom-0 left-0 right-0 p-margin bg-gradient-to-t from-background via-background/95 to-transparent pt-6 pb-safe z-40 pointer-events-none">
+<div class="max-w-[393px] mx-auto pointer-events-auto">
+<button class="w-full h-[52px] rounded-full bg-accent-fill text-on-primary font-label text-label flex items-center justify-center gap-2 shadow-[0_4px_16px_rgba(0,120,143,0.25)] active:bg-accent-pressed active:scale-[0.98] transition-all" id="addMomentBtn" type="button">
+<span class="material-symbols-outlined text-[20px]">photo_camera</span>
+<span>Add a moment</span>
+</button>
+</div>
+</div>
+</div>
+<script>
+  // Simple micro-interaction for liking a moment and adding camera engagement
+  document.querySelectorAll('button[aria-label="Like moment"]').forEach(btn => {
+    btn.addEventListener('click', function(e) {
+      e.stopPropagation();
+      const icon = this.querySelector('.material-symbols-outlined');
+      const isLiked = icon.style.fontVariationSettings.includes("'FILL' 1");
+      
+      if (isLiked) {
+        icon.style.fontVariationSettings = "'FILL' 0";
+        this.classList.remove('text-support');
+        this.classList.add('text-white');
+      } else {
+        icon.style.fontVariationSettings = "'FILL' 1";
+        this.classList.remove('text-white');
+        this.classList.add('text-support');
+        
+        // Show gentle feedback toast
+        const toast = document.getElementById('toast');
+        if (toast) {
+          toast.classList.remove('opacity-0');
+          setTimeout(() => toast.classList.add('opacity-0'), 1800);
+        }
+      }
+    });
+  });
+
+  const addBtn = document.getElementById('addMomentBtn');
+  if (addBtn) {
+    addBtn.addEventListener('click', () => {
+      const toast = document.getElementById('toast');
+      if (toast) {
+        toast.querySelector('span:last-child').textContent = "Camera opening...";
+        toast.classList.remove('opacity-0');
+        setTimeout(() => toast.classList.add('opacity-0'), 1600);
+      }
+    });
+  }
+</script></main></body></html>

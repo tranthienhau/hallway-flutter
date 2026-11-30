@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Hangout Detail - Padel doubles</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root {
+      --bg: #F4FBFC;
+      --surface: #FFFFFF;
+      --surface-alt: #E6F4F7;
+      --accent: #00C2E8;
+      --accent-fill: #00788F;
+      --accent-pressed: #007087;
+      --accent-tint: #DBF6FC;
+      --support: #FF7AB6;
+      --support-strong: #FF529E;
+      --ink-primary: #0C1C1F;
+      --ink-secondary: #3E5358;
+      --ink-tertiary: #5A6F74;
+      --border-hairline: #D2E4E8;
+      --border-control: #669CA0;
+      --danger: #CE2020;
+      --danger-bg: #FBE5E5;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--ink-primary);
+      font-family: 'Barlow Condensed', sans-serif;
+      margin: 0;
+      padding: 0;
+      -webkit-font-smoothing: antialiased;
+      display: flex;
+      justify-content: center;
+      min-height: 100vh;
+    }
+
+    .font-display {
+      font-family: 'Oswald', sans-serif;
+      text-transform: uppercase;
+      letter-spacing: -0.01em;
+    }
+
+    .mobile-frame {
+      width: 100%;
+      max-width: 393px;
+      min-height: 852px;
+      background: var(--bg);
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 0 40px rgba(12, 28, 31, 0.08);
+      overflow-x: hidden;
+    }
+
+    .card-shadow {
+      box-shadow: 0 1px 2px rgba(12, 28, 31, 0.04), 0 8px 24px rgba(12, 28, 31, 0.06);
+    }
+
+    .sticky-bar-shadow {
+      box-shadow: 0 -4px 20px rgba(12, 28, 31, 0.06);
+    }
+  </style>
+</head>
+<body class="bg-slate-100 flex items-center justify-center p-0 md:p-6">
+
+  <!-- Mobile Viewport Frame (393x852) -->
+  <main class="mobile-frame bg-[#F4FBFC] flex flex-col justify-between relative pb-28">
+
+    <!-- Scrollable Content -->
+    <div class="w-full">
+      <!-- Top Cover Image Header -->
+      <div class="relative w-full h-[270px] bg-slate-900 overflow-hidden">
+        <img 
+          src="https://lh3.googleusercontent.com/aida/ALJJyrDvgUEQp84z-r-wT7nHix-6W8Ns1L7REY4u7c_ErbuOk4sK2Cb2mMg0S86q3-BEs8okiE5VYiq5XcglTNXrnr8hVHra7mzjzvJ3VFHIPW95faNuoCtyE5GSsk3Gj1MbKZjcNLDxfeISM7og8RJU1Z-DCzx5Lv5vF7cBG9_41YBRFLvxqkrRPG7Ic-arE0ZhPL7dCCjv0USZL_z4R8tFIUP9h7w6VhxkDRJwQ6guIABA0w" 
+          alt="Padel tennis court at night with bright lights" 
+          class="w-full h-full object-cover object-center"
+        />
+        <!-- Subtle dark gradient on top for status bar and back button readability -->
+        <div class="absolute inset-0 bg-gradient-to-b from-black/60 via-transparent to-black/30 pointer-events-none"></div>
+
+        <!-- Floating Back Button Overlay -->
+        <div class="absolute top-12 left-5 z-20">
+          <button 
+            type="button" 
+            aria-label="Back" 
+            class="w-10 h-10 rounded-full bg-white/95 backdrop-blur-sm card-shadow flex items-center justify-center text-[#0C1C1F] hover:bg-white active:scale-95 transition-all"
+          >
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+              <path d="m15 18-6-6 6-6"/>
+            </svg>
+          </button>
+        </div>
+
+        <!-- Sports & Spots Badges overlay -->
+        <div class="absolute bottom-4 left-5 right-5 flex items-center justify-between pointer-events-none">
+          <div class="flex items-center gap-2">
+            <span class="px-3 py-1 bg-[#00788F] text-white text-[13px] font-semibold tracking-wide rounded-full uppercase">
+              Sports
+            </span>
+            <span class="px-3 py-1 bg-white/90 backdrop-blur-sm text-[#0C1C1F] text-[13px] font-semibold rounded-full flex items-center gap-1.5">
+              <span class="w-2 h-2 rounded-full bg-[#FF7AB6]"></span>
+              2 spots left
+            </span>
+          </div>
+          <span class="px-3 py-1 bg-black/50 backdrop-blur-sm text-white/90 text-[12px] font-medium rounded-full">
+            Outdoor Court 2
+          </span>
+        </div>
+      </div>
+
+      <!-- Main Body Container -->
+      <div class="px-5 pt-5 pb-6 flex flex-col gap-5">
+
+        <!-- Title and Quick Tagline -->
+        <div class="flex flex-col gap-1.5">
+          <h1 class="font-display text-[30px] leading-[1.1] font-semibold text-[#0C1C1F]">
+            Padel doubles, need 2 more
+          </h1>
+          <p class="text-[15px] text-[#3E5358] font-normal leading-snug">
+            Intermediate friendly, bring your racket or rent on-site. Looking for an energetic rally!
+          </p>
+        </div>
+
+        <!-- Info Card: Clock, Map-Pin, Users -->
+        <div class="bg-white rounded-[20px] p-4 card-shadow border border-[#D2E4E8]/60 flex flex-col divide-y divide-[#D2E4E8]/70">
+          
+          <!-- Time Row -->
+          <div class="flex items-center gap-3.5 py-2.5 first:pt-0">
+            <div class="w-10 h-10 rounded-full bg-[#DBF6FC] flex items-center justify-center shrink-0 text-[#00788F]">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"/>
+                <polyline points="12 6 12 12 16 14"/>
+              </svg>
+            </div>
+            <div class="flex flex-col">
+              <span class="text-[16px] font-semibold text-[#0C1C1F] leading-tight">Today, 8:00 pm to 9:30 pm</span>
+              <span class="text-[13px] text-[#5A6F74]">Starts in 45 minutes</span>
+            </div>
+          </div>
+
+          <!-- Location Row -->
+          <div class="flex items-center gap-3.5 py-2.5">
+            <div class="w-10 h-10 rounded-full bg-[#DBF6FC] flex items-center justify-center shrink-0 text-[#00788F]">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+            </div>
+            <div class="flex flex-col">
+              <span class="text-[16px] font-semibold text-[#0C1C1F] leading-tight">Sports Hall, court 2</span>
+              <span class="text-[13px] text-[#5A6F74]">Coastline Sports Complex • West Wing</span>
+            </div>
+          </div>
+
+          <!-- Attendance Status Row -->
+          <div class="flex items-center gap-3.5 py-2.5 last:pb-0">
+            <div class="w-10 h-10 rounded-full bg-[#DBF6FC] flex items-center justify-center shrink-0 text-[#00788F]">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+                <circle cx="9" cy="7" r="4"/>
+                <path d="M22 21v-2a4 4 0 0 0-3-3.87"/>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+              </svg>
+            </div>
+            <div class="flex flex-col">
+              <span class="text-[16px] font-semibold text-[#0C1C1F] leading-tight">4 of 6 going</span>
+              <span class="text-[13px] text-[#00788F] font-medium">2 open spots remaining</span>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Host Row Card -->
+        <div class="bg-white rounded-[20px] p-4 card-shadow border border-[#D2E4E8]/60 flex items-center justify-between">
+          <div class="flex items-center gap-3">
+            <div class="relative">
+              <img 
+                src="https://lh3.googleusercontent.com/aida/ALJJyrCOyfZS2npTleI4FqDeM9XNWP-J2CoU9X5m9eiToCKnz60ktYQocy_czKs9CAHkcDKjnZAx1242SIa1DRk7sZB275lXS3CYl4CEz8lt76aTmgryols8fkc55kDMvT35Z3w-tJ6kV6fjQ9IapAGdGnQPP1o-GqKCr4jQpmCJz-Od-8M4LfOQ-uibXDuM00cGsmBaiyBz7sKZTFyi9te_qLPCETQRiCwVwWiIHiC0J9rCoLo" 
+                alt="Yusuf Rahman" 
+                class="w-12 h-12 rounded-full object-cover border-2 border-white shadow-sm"
+              />
+              <span class="absolute bottom-0 right-0 w-3.5 h-3.5 rounded-full bg-[#0E7C3A] border-2 border-white"></span>
+            </div>
+            <div class="flex flex-col">
+              <span class="text-[13px] text-[#5A6F74] font-medium">Organized by</span>
+              <span class="text-[17px] font-semibold text-[#0C1C1F] leading-tight">Hosted by Yusuf Rahman</span>
+            </div>
+          </div>
+          <span class="px-2.5 py-1 rounded-full bg-[#E0EFF2] text-[#00748A] text-[12px] font-semibold">
+            Host
+          </span>
+        </div>
+
+        <!-- Going Section -->
+        <div class="flex flex-col gap-2.5">
+          <div class="flex items-center justify-between">
+            <h2 class="font-display text-[19px] font-semibold text-[#0C1C1F] uppercase tracking-wide">
+              Going (4)
+            </h2>
+            <span class="text-[13px] text-[#5A6F74] font-medium">Max 6 players</span>
+          </div>
+
+          <!-- 4 Real Photo Avatars -->
+          <div class="grid grid-cols-4 gap-2.5">
+            <!-- Yusuf -->
+            <div class="bg-white rounded-[16px] p-2.5 flex flex-col items-center gap-1.5 card-shadow border border-[#D2E4E8]/60">
+              <div class="relative">
+                <img 
+                  src="https://lh3.googleusercontent.com/aida/ALJJyrCOyfZS2npTleI4FqDeM9XNWP-J2CoU9X5m9eiToCKnz60ktYQocy_czKs9CAHkcDKjnZAx1242SIa1DRk7sZB275lXS3CYl4CEz8lt76aTmgryols8fkc55kDMvT35Z3w-tJ6kV6fjQ9IapAGdGnQPP1o-GqKCr4jQpmCJz-Od-8M4LfOQ-uibXDuM00cGsmBaiyBz7sKZTFyi9te_qLPCETQRiCwVwWiIHiC0J9rCoLo" 
+                  alt="Yusuf" 
+                  class="w-12 h-12 rounded-full object-cover border border-[#00788F]"
+                />
+                <span class="absolute -bottom-1 -right-1 bg-[#00788F] text-white text-[9px] font-bold px-1.5 py-0.2 rounded-full uppercase">Host</span>
+              </div>
+              <span class="text-[14px] font-semibold text-[#0C1C1F] truncate w-full text-center">Yusuf</span>
+            </div>
+
+            <!-- Omar -->
+            <div class="bg-white rounded-[16px] p-2.5 flex flex-col items-center gap-1.5 card-shadow border border-[#D2E4E8]/60">
+              <img 
+                src="https://lh3.googleusercontent.com/aida/ALJJyrCOyfZS2npTleI4FqDeM9XNWP-J2CoU9X5m9eiToCKnz60ktYQocy_czKs9CAHkcDKjnZAx1242SIa1DRk7sZB275lXS3CYl4CEz8lt76aTmgryols8fkc55kDMvT35Z3w-tJ6kV6fjQ9IapAGdGnQPP1o-GqKCr4jQpmCJz-Od-8M4LfOQ-uibXDuM00cGsmBaiyBz7sKZTFyi9te_qLPCETQRiCwVwWiIHiC0J9rCoLo" 
+                alt="Omar" 
+                class="w-12 h-12 rounded-full object-cover"
+              />
+              <span class="text-[14px] font-semibold text-[#0C1C1F] truncate w-full text-center">Omar</span>
+            </div>
+
+            <!-- Maya -->
+            <div class="bg-white rounded-[16px] p-2.5 flex flex-col items-center gap-1.5 card-shadow border border-[#D2E4E8]/60">
+              <img 
+                src="https://lh3.googleusercontent.com/aida/ALJJyrB0qpvICSPCCK-E1uk169oxaSDC25sPGhQLkOomSspR5z6eK2lJEZY-0ge9W9XbdvPggp-5WhcrWUH3MHYShTrvWM58WqYNCxEbaKvPSL5sdrMmnTXpRZCZFSvNkhooeiaMbHaOYHeQAe_q3XxpLKrtywI49cEONnREJQBGItvMPmn_zCThKuJyynPxKyAMnJTAtd8eGO8OaN-Vem8KYAiy80cVmaLLjB2pd0iu_YG3DQ" 
+                alt="Maya" 
+                class="w-12 h-12 rounded-full object-cover"
+              />
+              <span class="text-[14px] font-semibold text-[#0C1C1F] truncate w-full text-center">Maya</span>
+            </div>
+
+            <!-- Khalid -->
+            <div class="bg-white rounded-[16px] p-2.5 flex flex-col items-center gap-1.5 card-shadow border border-[#D2E4E8]/60">
+              <img 
+                src="https://lh3.googleusercontent.com/aida/ALJJyrCxfcnSp3hVyF3MebURw2U0qOZNGeY3H6X1Blt-JPkaEsXSCQZA7D3I_ZXuRB5XAlHxykHObvO14xZQrpIfwKdV4-tCFXyZxBaVO4ZGkbSe_2-LFFLGZiQ2mN_SpeesKEspZyq3tovx5PGzmwaT0Sd3AIy8NXPDQTU5XHBYwW19PUYxYXkA9xwdLL9MoAiIYeqRVTjnc-Rul69zx3V77qmKF_wVuZzVFDMutOTljpglAYw" 
+                alt="Khalid" 
+                class="w-12 h-12 rounded-full object-cover"
+              />
+              <span class="text-[14px] font-semibold text-[#0C1C1F] truncate w-full text-center">Khalid</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Moments Section -->
+        <div class="flex flex-col gap-2.5 pt-1">
+          <div class="flex items-center justify-between">
+            <h2 class="font-display text-[19px] font-semibold text-[#0C1C1F] uppercase tracking-wide">
+              Moments
+            </h2>
+            <span class="text-[13px] text-[#5A6F74]">Court updates</span>
+          </div>
+
+          <!-- 4 Tiles Grid (3 Real Photos + 1 Dashed Tile) -->
+          <div class="grid grid-cols-4 gap-2">
+            <!-- Moment 1: Court Warmup -->
+            <div class="aspect-square rounded-[14px] overflow-hidden bg-slate-200 card-shadow border border-[#D2E4E8]/70">
+              <img 
+                src="https://lh3.googleusercontent.com/aida/ALJJyrDvgUEQp84z-r-wT7nHix-6W8Ns1L7REY4u7c_ErbuOk4sK2Cb2mMg0S86q3-BEs8okiE5VYiq5XcglTNXrnr8hVHra7mzjzvJ3VFHIPW95faNuoCtyE5GSsk3Gj1MbKZjcNLDxfeISM7og8RJU1Z-DCzx5Lv5vF7cBG9_41YBRFLvxqkrRPG7Ic-arE0ZhPL7dCCjv0USZL_z4R8tFIUP9h7w6VhxkDRJwQ6guIABA0w" 
+                alt="Padel court moment" 
+                class="w-full h-full object-cover"
+              />
+            </div>
+
+            <!-- Moment 2: Karak refreshments -->
+            <div class="aspect-square rounded-[14px] overflow-hidden bg-slate-200 card-shadow border border-[#D2E4E8]/70">
+              <img 
+                src="https://lh3.googleusercontent.com/aida/ALJJyrCZ8WRVySQ7ucdsKXB0f7NtWU-YwACZUWm6F5tbVKJNXfSCrT2KvfNNGaL1eOLe5rWmeE2kDIxD4Ty-kh4Gu9nruJoDp7TPqyLJo6UMQrfgmEuUXAcpi6ApQ4wJEm43JgviWfmlvZeuO7slsFvwiZfK5qRBWg66mkjF_HztUhfI88zqyFMl9_SsUguVasCirh1cNxHKIDnEwQ8X7ASuRICIbLedTWP11mXymcaNxOBpeow" 
+                alt="Drinks and racket bag" 
+                class="w-full h-full object-cover"
+              />
+            </div>
+
+            <!-- Moment 3: Sunset campus walk to court -->
+            <div class="aspect-square rounded-[14px] overflow-hidden bg-slate-200 card-shadow border border-[#D2E4E8]/70">
+              <img 
+                src="https://lh3.googleusercontent.com/aida/ALJJyrCA1Zzc1dZmFmWQyKx_3SgSohBMRZ1lDiTPqV-C-1BH3d4hRdH6YK9xYZP62Ddl3YgkYaQW96e7r-ttUwuJrHJUtzDa9X2yQwl10rAdtwgKpXna0m405__5D5cBhapPna7bvJADpzSDIix_K7RwvDnJM9wdSaPnHk196Ck-UH6d7xeu0wd6PsUZwe2hEGVwFLK2RLtKEg1lEW6iLLdmdTuKj_PPnUUcYNynVqX7Gha55g" 
+                alt="Heading to the court" 
+                class="w-full h-full object-cover"
+              />
+            </div>
+
+            <!-- Moment 4: Dashed Tile 'Add a moment' -->
+            <button 
+              type="button" 
+              class="aspect-square rounded-[14px] border-2 border-dashed border-[#669CA0] bg-[#E6F4F7]/60 hover:bg-[#DBF6FC] transition-colors flex flex-col items-center justify-center p-1 text-[#00788F] group"
+            >
+              <svg class="w-5 h-5 mb-0.5 group-hover:scale-110 transition-transform" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/>
+                <circle cx="12" cy="13" r="3"/>
+              </svg>
+              <span class="text-[11px] font-semibold text-[#00788F] text-center leading-none">Add a moment</span>
+            </button>
+          </div>
+
+          <!-- Moments Caption -->
+          <p class="text-[13px] text-[#5A6F74] font-medium flex items-center gap-1.5 pt-0.5">
+            <svg class="w-3.5 h-3.5 text-[#5A6F74]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="10"/>
+              <path d="M12 16v-4"/>
+              <path d="M12 8h.01"/>
+            </svg>
+            Camera only, visible to people at this plan
+          </p>
+        </div>
+
+        <!-- Report Link -->
+        <div class="pt-2 pb-1 flex justify-center">
+          <button 
+            type="button" 
+            class="text-[13px] font-semibold text-[#CE2020] hover:underline px-3 py-1 flex items-center gap-1"
+          >
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/>
+              <line x1="4" x2="4" y1="22" y2="15"/>
+            </svg>
+            Report
+          </button>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- FOCAL Sticky Bottom Action Area -->
+    <div class="fixed md:absolute bottom-0 left-0 right-0 w-full max-w-[393px] mx-auto bg-white/95 backdrop-blur-md border-t border-[#D2E4E8] px-5 py-4 sticky-bar-shadow z-30">
+      <div class="flex items-center gap-3">
+        <!-- Join Plan CTA Pill Button -->
+        <button 
+          type="button" 
+          class="flex-1 h-[52px] rounded-full bg-[#00788F] hover:bg-[#007087] active:scale-[0.99] text-white font-semibold text-[15px] uppercase tracking-wide flex items-center justify-center gap-2 card-shadow transition-all"
+        >
+          <span>Join plan</span>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 12h14"/>
+            <path d="m12 5 7 7-7 7"/>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Home Indicator Clearance -->
+      <div class="w-32 h-1 bg-[#0C1C1F]/20 rounded-full mx-auto mt-3"></div>
+    </div>
+
+  </main>
+
+</body>
+</html>

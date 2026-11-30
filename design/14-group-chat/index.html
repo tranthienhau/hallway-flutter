@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Debate Society Chat</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Barlow Condensed', sans-serif;
+      background-color: #F4FBFC;
+      color: #0C1C1F;
+    }
+    .font-display {
+      font-family: 'Oswald', sans-serif;
+    }
+    /* Hide scrollbars */
+    ::-webkit-scrollbar {
+      display: none;
+    }
+  </style>
+</head>
+<body class="flex justify-center items-center min-h-screen p-0 sm:p-4 bg-slate-100">
+  <!-- Mobile Container (393x852 approx) -->
+  <div class="relative w-full max-w-[393px] h-[852px] bg-[#F4FBFC] flex flex-col overflow-hidden shadow-2xl sm:rounded-[36px] border border-[#D2E4E8]">
+
+    <!-- Status Bar / Top notch space -->
+    <div class="h-11 pt-2 px-6 flex justify-between items-center text-xs font-semibold tracking-wider text-[#0C1C1F] select-none bg-white/90 backdrop-blur-md z-30 shrink-0">
+      <span>9:41</span>
+      <div class="flex items-center space-x-2">
+        <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3c-4.97 0-9 4.03-9 9 0 2.12.74 4.07 1.97 5.61L4.35 19.4c-.39.39-.39 1.02 0 1.41.39.39 1.02.39 1.41 0l1.9-1.9C9.28 19.59 10.58 20 12 20c4.97 0 9-4.03 9-9s-4.03-9-9-9zm0 15c-3.31 0-6-2.69-6-6s2.69-6 6-6 6 2.69 6 6-2.69 6-6 6z"/></svg>
+        <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="currentColor"><path d="M1 9l2 2c4.97-4.97 13.03-4.97 18 0l2-2C16.93 2.93 7.08 2.93 1 9zm8 8l3 3 3-3c-1.65-1.66-4.34-1.66-6 0zm-4-4l2 2c2.76-2.76 7.24-2.76 10 0l2-2C15.14 9.14 8.87 9.14 5 13z"/></svg>
+        <div class="w-5 h-2.5 border border-[#0C1C1F] rounded-sm p-0.5 flex items-center">
+          <div class="w-full h-full bg-[#0C1C1F] rounded-2xs"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Header -->
+    <header class="bg-white px-4 py-2.5 flex items-center justify-between border-b border-[#D2E4E8] shadow-sm z-20 shrink-0">
+      <div class="flex items-center space-x-3">
+        <!-- Back Arrow -->
+        <button class="w-9 h-9 flex items-center justify-center rounded-full hover:bg-[#E6F4F7] transition active:scale-95 text-[#0C1C1F]" aria-label="Go back">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+            <polyline points="15 18 9 12 15 6"></polyline>
+          </svg>
+        </button>
+
+        <!-- Group Photo & Info -->
+        <div class="flex items-center space-x-2.5">
+          <div class="relative">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBrng7kLwGhIhk8Wjv1_Z11Vi5676SfiVkGtvIa12Jqe7rnPL_yZw8GQr5pWF6xKs8FHNaiys4i6e0lreAPwRMnaIQNN90VtmYZC1gsaO0Quy7sqOBOBjZkHEbPMRD6lWjZm1qgVk2xndOmB5K8VYCpsBKHnAWLtTxDjUUBMSovw6Zn8-iP8rPYYv4Dz6qjcxgE1PDshJ-B0_XxhxuVSU0BiGTXK1ezXLGFtTt2SQHj9g" alt="Debate Stage" class="w-10 h-10 rounded-full object-cover border border-[#D2E4E8] shadow-sm">
+            <span class="absolute bottom-0 right-0 w-3 h-3 bg-[#0E7C3A] border-2 border-white rounded-full"></span>
+          </div>
+          <div class="flex flex-col">
+            <h1 class="font-display font-semibold text-base leading-tight tracking-wide text-[#0C1C1F] uppercase">Debate Society</h1>
+            <div class="flex items-center space-x-1.5 text-xs text-[#5A6F74] font-medium leading-tight">
+              <span>186 members</span>
+              <span class="w-1 h-1 rounded-full bg-[#5A6F74]"></span>
+              <span class="text-[#00788F] font-semibold">12 online</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Action / More button -->
+      <div class="flex items-center space-x-1">
+        <button class="w-8 h-8 flex items-center justify-center rounded-full hover:bg-[#E6F4F7] text-[#3E5358]" aria-label="Group Details">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="1"></circle>
+            <circle cx="12" cy="5" r="1"></circle>
+            <circle cx="12" cy="19" r="1"></circle>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- Pinned Announcement Card -->
+    <div class="px-4 py-2.5 bg-[#DBF6FC] border-b border-[#00C2E8]/30 flex items-center justify-between shadow-xs shrink-0 z-10">
+      <div class="flex items-center space-x-2.5 overflow-hidden">
+        <div class="w-7 h-7 rounded-full bg-white/80 flex items-center justify-center shrink-0 text-[#00788F]">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+            <line x1="12" y1="17" x2="12" y2="22"></line>
+            <path d="M5 17h14v-1.76a2 2 0 0 0-1.11-1.79l-1.78-.9A2 2 0 0 1 15 10.76V6h1a2 2 0 0 0 0-4H8a2 2 0 0 0 0 4h1v4.76a2 2 0 0 1-1.11 1.79l-1.78.9A2 2 0 0 0 5 15.24Z"></path>
+          </svg>
+        </div>
+        <div class="truncate text-xs font-semibold text-[#00788F]">
+          <span class="font-bold text-[#0C1C1F]">PINNED:</span> Practice moved to Room 210 on Thursday
+        </div>
+      </div>
+      <button class="text-[#00788F] text-xs font-bold shrink-0 ml-2 hover:underline">
+        View
+      </button>
+    </div>
+
+    <!-- Chat Messages Stream -->
+    <main class="flex-1 overflow-y-auto p-4 space-y-4">
+      
+      <!-- Timestamp divider -->
+      <div class="flex items-center justify-center my-1">
+        <span class="bg-white/90 border border-[#D2E4E8] text-[#5A6F74] text-[11px] font-semibold px-3 py-0.5 rounded-full uppercase tracking-wider shadow-2xs">
+          Today, 3:24 PM
+        </span>
+      </div>
+
+      <!-- Message 1: Khalid Mansour -->
+      <div class="flex items-start space-x-2.5 max-w-[85%]">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrCOyfZS2npTleI4FqDeM9XNWP-J2CoU9X5m9eiToCKnz60ktYQocy_czKs9CAHkcDKjnZAx1242SIa1DRk7sZB275lXS3CYl4CEz8lt76aTmgryols8fkc55kDMvT35Z3w-tJ6kV6fjQ9IapAGdGnQPP1o-GqKCr4jQpmCJz-Od-8M4LfOQ-uibXDuM00cGsmBaiyBz7sKZTFyi9te_qLPCETQRiCwVwWiIHiC0J9rCoLo" alt="Khalid Mansour" class="w-8 h-8 rounded-full object-cover shrink-0 border border-[#D2E4E8] mt-0.5">
+        <div class="flex flex-col">
+          <div class="flex items-center space-x-2 mb-1">
+            <span class="text-xs font-bold text-[#0C1C1F]">Khalid Mansour</span>
+            <span class="text-[10px] text-[#5A6F74]">3:24 PM</span>
+          </div>
+          <div class="bg-white text-[#0C1C1F] p-3 rounded-2xl rounded-tl-sm border border-[#D2E4E8]/80 shadow-sm text-sm leading-snug">
+            Who has the motion for Thursday?
+          </div>
+        </div>
+      </div>
+
+      <!-- Message 2: Sara Idris -->
+      <div class="flex items-start space-x-2.5 max-w-[85%]">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrB0qpvICSPCCK-E1uk169oxaSDC25sPGhQLkOomSspR5z6eK2lJEZY-0ge9W9XbdvPggp-5WhcrWUH3MHYShTrvWM58WqYNCxEbaKvPSL5sdrMmnTXpRZCZFSvNkhooeiaMbHaOYHeQAe_q3XxpLKrtywI49cEONnREJQBGItvMPmn_zCThKuJyynPxKyAMnJTAtd8eGO8OaN-Vem8KYAiy80cVmaLLjB2pd0iu_YG3DQ" alt="Sara Idris" class="w-8 h-8 rounded-full object-cover shrink-0 border border-[#D2E4E8] mt-0.5">
+        <div class="flex flex-col">
+          <div class="flex items-center space-x-2 mb-1">
+            <span class="text-xs font-bold text-[#0C1C1F]">Sara Idris</span>
+            <span class="text-[10px] text-[#5A6F74]">3:26 PM</span>
+          </div>
+          <div class="bg-white text-[#0C1C1F] p-3 rounded-2xl rounded-tl-sm border border-[#D2E4E8]/80 shadow-sm text-sm leading-snug">
+            This house would ban homework, I will send the brief
+          </div>
+        </div>
+      </div>
+
+      <!-- Message 3: Own message (Right aligned) -->
+      <div class="flex flex-col items-end ml-auto max-w-[80%]">
+        <div class="bg-[#00788F] text-white p-3 rounded-2xl rounded-tr-sm shadow-sm text-sm leading-snug font-medium">
+          I can be first speaker
+        </div>
+        <div class="flex items-center space-x-1 mt-1 text-[10px] text-[#5A6F74]">
+          <span>3:28 PM</span>
+          <svg class="w-3.5 h-3.5 text-[#00788F]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <polyline points="20 6 9 17 4 12"></polyline>
+          </svg>
+        </div>
+      </div>
+
+      <!-- Message 4: Poll bubble -->
+      <div class="flex items-start space-x-2.5 max-w-[90%]">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrCOyfZS2npTleI4FqDeM9XNWP-J2CoU9X5m9eiToCKnz60ktYQocy_czKs9CAHkcDKjnZAx1242SIa1DRk7sZB275lXS3CYl4CEz8lt76aTmgryols8fkc55kDMvT35Z3w-tJ6kV6fjQ9IapAGdGnQPP1o-GqKCr4jQpmCJz-Od-8M4LfOQ-uibXDuM00cGsmBaiyBz7sKZTFyi9te_qLPCETQRiCwVwWiIHiC0J9rCoLo" alt="Khalid Mansour" class="w-8 h-8 rounded-full object-cover shrink-0 border border-[#D2E4E8] mt-0.5">
+        <div class="flex flex-col w-full">
+          <div class="flex items-center space-x-2 mb-1">
+            <span class="text-xs font-bold text-[#0C1C1F]">Khalid Mansour</span>
+            <span class="text-[10px] text-[#5A6F74]">3:30 PM</span>
+          </div>
+          
+          <!-- Poll Card inside message -->
+          <div class="bg-white p-3.5 rounded-2xl rounded-tl-sm border border-[#D2E4E8] shadow-sm w-full space-y-3">
+            <div class="flex items-center justify-between">
+              <div class="flex items-center space-x-1.5">
+                <span class="p-1 rounded-md bg-[#DBF6FC] text-[#00788F]">
+                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <line x1="18" y1="20" x2="18" y2="10"></line>
+                    <line x1="12" y1="20" x2="12" y2="4"></line>
+                    <line x1="6" y1="20" x2="6" y2="14"></line>
+                  </svg>
+                </span>
+                <span class="text-xs font-bold text-[#5A6F74] uppercase tracking-wider">Group Poll</span>
+              </div>
+              <span class="text-[11px] text-[#5A6F74] font-medium">16 votes</span>
+            </div>
+
+            <div class="font-display font-semibold text-base text-[#0C1C1F]">
+              Pizza after practice?
+            </div>
+
+            <!-- Option 1: Yes 14 -->
+            <div class="relative bg-[#E6F4F7] rounded-xl overflow-hidden h-11 flex items-center justify-between px-3 cursor-pointer hover:opacity-95 transition">
+              <!-- Fill bar: 14 / 16 = 87.5% -->
+              <div class="absolute inset-y-0 left-0 bg-[#DBF6FC] w-[87.5%] border-r-2 border-[#00788F]/50"></div>
+              <div class="relative z-10 flex items-center space-x-2 font-semibold text-sm text-[#0C1C1F]">
+                <div class="w-4 h-4 rounded-full border-2 border-[#00788F] flex items-center justify-center bg-white">
+                  <div class="w-2 h-2 rounded-full bg-[#00788F]"></div>
+                </div>
+                <span>Yes</span>
+              </div>
+              <span class="relative z-10 text-xs font-bold text-[#00788F]">14</span>
+            </div>
+
+            <!-- Option 2: No 2 -->
+            <div class="relative bg-[#E6F4F7] rounded-xl overflow-hidden h-11 flex items-center justify-between px-3 cursor-pointer hover:opacity-95 transition">
+              <!-- Fill bar: 2 / 16 = 12.5% -->
+              <div class="absolute inset-y-0 left-0 bg-[#DBF6FC] w-[12.5%] border-r-2 border-[#00788F]/30"></div>
+              <div class="relative z-10 flex items-center space-x-2 font-semibold text-sm text-[#0C1C1F]">
+                <div class="w-4 h-4 rounded-full border-2 border-[#669CA0] bg-white"></div>
+                <span>No</span>
+              </div>
+              <span class="relative z-10 text-xs font-bold text-[#5A6F74]">2</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </main>
+
+    <!-- Bottom Input Bar (NO bottom tab bar or navigation) -->
+    <div class="bg-white border-t border-[#D2E4E8] px-3.5 py-3 flex items-center space-x-2.5 z-20 shrink-0 shadow-sm">
+      <!-- Camera Icon Button -->
+      <button class="w-10 h-10 rounded-full flex items-center justify-center text-[#00788F] bg-[#DBF6FC] hover:bg-[#c9f1f9] active:scale-95 transition shrink-0" aria-label="Camera">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+          <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+          <circle cx="12" cy="13" r="4"></circle>
+        </svg>
+      </button>
+
+      <!-- Text Input -->
+      <div class="flex-1 relative flex items-center">
+        <input 
+          type="text" 
+          placeholder="Message" 
+          class="w-full h-11 bg-white border border-[#669CA0] rounded-full pl-4 pr-10 text-sm text-[#0C1C1F] placeholder-[#5A6F74] focus:outline-none focus:ring-2 focus:ring-[#00788F] focus:border-transparent transition"
+        >
+        <!-- Smile / Attach sub-action -->
+        <button class="absolute right-3 text-[#5A6F74] hover:text-[#0C1C1F]" aria-label="Insert emoji">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="10"></circle>
+            <path d="M8 14s1.5 2 4 2 4-2 4-2"></path>
+            <line x1="9" y1="9" x2="9.01" y2="9"></line>
+            <line x1="15" y1="9" x2="15.01" y2="9"></line>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Round #00788F Send Button -->
+      <button class="w-11 h-11 rounded-full bg-[#00788F] hover:bg-[#007087] active:scale-95 text-white flex items-center justify-center shadow-md transition shrink-0" aria-label="Send message">
+        <svg class="w-5 h-5 translate-x-0.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+          <line x1="22" y1="2" x2="11" y2="13"></line>
+          <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Home indicator bar -->
+    <div class="h-6 bg-white flex justify-center items-center shrink-0">
+      <div class="w-32 h-1 bg-slate-300 rounded-full"></div>
+    </div>
+
+  </div>
+</body>
+</html>
